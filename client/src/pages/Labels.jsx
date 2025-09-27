@@ -4,6 +4,7 @@ import { useLocation } from 'react-router-dom';
 import JsBarcode from 'jsbarcode';
 import jsPDF from 'jspdf';
 import { listProducts } from '../lib/api';
+import { buildLabelLines, buildLabelPayload, buildLabelTitle } from '../lib/labels';
 import Pagination from '../components/Pagination';
 
 export default function Labels() {
@@ -44,10 +45,22 @@ export default function Labels() {
   useEffect(()=>{ refresh(); }, [refresh]);
 
   useEffect(() => {
-    products.forEach(p => {
+    products.forEach((p) => {
       const canvas = canvasRefs.current[p._id];
       if (canvas) {
-        JsBarcode(canvas, p.barcode || p.sku, { format: 'code128', width: 2, height: 50, displayValue: true, fontSize: 12 });
+        const payload = buildLabelPayload(p);
+        try {
+          JsBarcode(canvas, payload, {
+            format: 'code128',
+            width: 1.4,
+            height: 54,
+            displayValue: false,
+            margin: 0,
+          });
+        } catch (err) {
+          // eslint-disable-next-line no-console
+          console.warn('No se pudo renderizar el código de barras para', p?.sku || p?._id, err);
+        }
       }
     });
   }, [products]);
@@ -56,18 +69,27 @@ export default function Labels() {
     const chosen = selected.size>0 ? products.filter(p=> selected.has(p._id)) : products;
     // Disposición más densa: A4 vertical, 3 columnas, filas compactas
     const doc = new jsPDF({ unit: 'mm', format: 'a4', orientation: 'portrait' });
-    renderLabelsToPdf(doc, chosen, { orientation: 'portrait', columns: 3, margin: 8, rowH: 28, barcodeH: 14, title: `Etiquetas (${selected.size>0?'selección':'página'})` });
+    renderLabelsToPdf(doc, chosen, {
+      orientation: 'portrait',
+      columns: 3,
+      margin: 8,
+      rowH: 40,
+      barcodeH: 16,
+      title: `Etiquetas (${selected.size>0 ? 'selección' : 'página'})`,
+    });
     const tag = selected.size>0 ? `sel_${chosen.length}` : `pag_${products.length}`;
     doc.save(`etiquetas_${tag}.pdf`);
   }
 
   // Helpers
   function renderLabelsToPdf(doc, items, opts={}){
-    const cfg = { orientation: 'landscape', columns: 4, margin: 6, rowH: 24, barcodeH: 12, title: 'Etiquetas', ...opts };
+    const cfg = { orientation: 'landscape', columns: 4, margin: 6, rowH: 34, barcodeH: 14, title: 'Etiquetas', ...opts };
     const pageW = cfg.orientation==='landscape' ? 297 : 210;
     const pageH = cfg.orientation==='landscape' ? 210 : 297;
     const colW = (pageW - cfg.margin*2) / cfg.columns;
-    let x = cfg.margin, y = cfg.margin;
+    let x = cfg.margin;
+    let y = cfg.margin;
+    let rowMaxHeight = cfg.rowH;
     // Encabezado opcional en primera página
     if (cfg.title) { doc.setFontSize(12); doc.text(cfg.title, cfg.margin, cfg.margin - 2, { baseline: 'bottom' }); }
     items.forEach((p, idx) => {
@@ -78,21 +100,54 @@ export default function Labels() {
         img = existing.toDataURL('image/png');
       } else {
         const tmp = document.createElement('canvas');
-  try { JsBarcode(tmp, p.barcode || p.sku, { format: 'code128', width: 1.5, height: cfg.barcodeH*3, displayValue: false }); } catch { /* ignore barcode render error */ }
+        try {
+          JsBarcode(tmp, buildLabelPayload(p), {
+            format: 'code128',
+            width: 1.2,
+            height: cfg.barcodeH * 3,
+            displayValue: false,
+            margin: 0,
+          });
+        } catch (error) {
+          // eslint-disable-next-line no-console
+          console.warn('No se pudo generar el código de barras temporal', error);
+        }
         img = tmp.toDataURL('image/png');
       }
       // Contenido de la etiqueta (compacto)
-      doc.setFontSize(8);
-      doc.text(`${p.sku} – ${(p.name||'').slice(0,40)}`, x, y + 4);
-      doc.addImage(img, 'PNG', x, y + 6, colW - 6, cfg.barcodeH);
-      doc.setFontSize(7);
-      doc.text(p.location || '', x, y + 6 + cfg.barcodeH + 4);
-      // siguiente slot
-      if ((idx+1) % cfg.columns !== 0) {
+      const title = buildLabelTitle(p);
+      const lines = buildLabelLines(p);
+      const slotHeight = Math.max(cfg.rowH, 12 + cfg.barcodeH + (lines.length * 3.4));
+      const columnIndex = idx % cfg.columns;
+
+      if (columnIndex === 0 && y + slotHeight > pageH - cfg.margin) {
+        doc.addPage(cfg.orientation);
+        x = cfg.margin;
+        y = cfg.margin;
+        rowMaxHeight = cfg.rowH;
+      }
+
+      doc.setFontSize(8.5);
+      doc.text(title, x, y + 3, { maxWidth: colW - 4 });
+      doc.addImage(img, 'PNG', x, y + 5, colW - 6, cfg.barcodeH);
+      doc.setFontSize(6.4);
+      lines.forEach((line, lineIdx) => {
+        doc.text(line, x, y + 6 + cfg.barcodeH + 4 + lineIdx * 3.4, { maxWidth: colW - 4 });
+      });
+      rowMaxHeight = Math.max(rowMaxHeight, slotHeight);
+
+      if ((idx + 1) % cfg.columns !== 0) {
         x += colW;
       } else {
-        x = cfg.margin; y += cfg.rowH;
-        if (y + cfg.rowH > pageH - cfg.margin) { doc.addPage(cfg.orientation); x = cfg.margin; y = cfg.margin; }
+        x = cfg.margin;
+        y += rowMaxHeight;
+        rowMaxHeight = cfg.rowH;
+        if (y + cfg.rowH > pageH - cfg.margin) {
+          doc.addPage(cfg.orientation);
+          x = cfg.margin;
+          y = cfg.margin;
+          rowMaxHeight = cfg.rowH;
+        }
       }
     });
   }
@@ -128,7 +183,14 @@ export default function Labels() {
     try {
       const all = await fetchAllProducts();
       const doc = new jsPDF({ unit:'mm', format:'a4', orientation:'landscape' });
-      renderLabelsToPdf(doc, all, { orientation:'landscape', columns:4, margin:6, rowH:24, barcodeH:12, title:`Etiquetas (todas) • ${all.length}` });
+      renderLabelsToPdf(doc, all, {
+        orientation: 'landscape',
+        columns: 4,
+        margin: 6,
+        rowH: 34,
+        barcodeH: 14,
+        title: `Etiquetas (todas) • ${all.length}`,
+      });
       doc.save(`etiquetas_todas_${all.length}.pdf`);
     } finally { setExporting(false); }
   }
@@ -141,7 +203,16 @@ export default function Labels() {
       const excludeSet = new Set(String(exclude||'').split(',').map(s=>Number(s.trim())).filter(n=>!isNaN(n) && n>0));
       const arr = await fetchRangeProducts(start, end, excludeSet);
       const doc = new jsPDF({ unit:'mm', format:'a4', orientation:'landscape' });
-      renderLabelsToPdf(doc, arr, { orientation:'landscape', columns:4, margin:6, rowH:24, barcodeH:12, title:`Etiquetas (pág. ${Math.min(start,end)}-${Math.max(start,end)}${excludeSet.size?` excepto ${[...excludeSet].join(',')}`:''}) • ${arr.length}` });
+      renderLabelsToPdf(doc, arr, {
+        orientation: 'landscape',
+        columns: 4,
+        margin: 6,
+        rowH: 34,
+        barcodeH: 14,
+        title: `Etiquetas (pág. ${Math.min(start, end)}-${Math.max(start, end)}${
+          excludeSet.size ? ` excepto ${[...excludeSet].join(',')}` : ''
+        }) • ${arr.length}`,
+      });
       doc.save(`etiquetas_rango_${Math.min(start,end)}-${Math.max(start,end)}.pdf`);
     } finally { setExporting(false); }
   }
@@ -173,20 +244,44 @@ export default function Labels() {
         <button className="btn-solid" onClick={exportPDF} disabled={exporting}>Exportar PDF {selected.size>0?'(selección)':'(página)'}</button>
       </div>
       <div className="grid" style={{display:'grid', gridTemplateColumns:'repeat(auto-fill,minmax(320px,1fr))', gap:16}}>
-        {products.map(p => (
-          <label key={p._id} className="panel hover-raise" style={{padding:16, display:'flex', flexDirection:'column', gap:8, cursor:'pointer'}}>
-            <div style={{display:'flex', alignItems:'center', gap:8}}>
-              <input type="checkbox" checked={selected.has(p._id)} onChange={(e)=>{
-                const next = new Set(selected);
-                if(e.target.checked) next.add(p._id); else next.delete(p._id);
-                setSelected(next);
-              }} />
-              <div style={{fontWeight:600, fontSize:14}}>{p.sku} - {p.name}</div>
-            </div>
-            <canvas ref={(el)=>{ canvasRefs.current[p._id] = el; }} style={{maxWidth:'100%'}} />
-            <div style={{fontSize:12, opacity:.65}}>{p.location || ''}</div>
-          </label>
-        ))}
+        {products.map((p) => {
+          const lines = buildLabelLines(p);
+          return (
+            <label
+              key={p._id}
+              className="panel hover-raise"
+              style={{ padding: 16, display: 'flex', flexDirection: 'column', gap: 8, cursor: 'pointer' }}
+            >
+              <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8, justifyContent: 'space-between' }}>
+                <input
+                  type="checkbox"
+                  checked={selected.has(p._id)}
+                  onChange={(e) => {
+                    const next = new Set(selected);
+                    if (e.target.checked) next.add(p._id);
+                    else next.delete(p._id);
+                    setSelected(next);
+                  }}
+                />
+                <div style={{ flex: 1, display: 'grid', gap: 2 }}>
+                  <div style={{ fontWeight: 600, fontSize: 14, lineHeight: 1.2 }}>{buildLabelTitle(p)}</div>
+                  <div style={{ fontSize: 12, opacity: 0.7 }}>{p.sku ? `SKU: ${p.sku}` : 'Sin SKU'}</div>
+                </div>
+              </div>
+              <canvas
+                ref={(el) => {
+                  canvasRefs.current[p._id] = el;
+                }}
+                style={{ maxWidth: '100%' }}
+              />
+              <div style={{ display: 'grid', gap: 2 }}>
+                {lines.map((line, idx) => (
+                  <div key={`${p._id}-line-${idx}`} style={{ fontSize: 11, opacity: 0.75 }}>{line}</div>
+                ))}
+              </div>
+            </label>
+          );
+        })}
         {products.length===0 && <div style={{opacity:.6, fontSize:14}}>Sin productos para mostrar.</div>}
       </div>
       <div style={{display:'flex', justifyContent:'space-between', alignItems:'center'}}>

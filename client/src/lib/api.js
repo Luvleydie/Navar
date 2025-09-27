@@ -42,6 +42,36 @@ export const listProducts = (params = {}) => {
   return req(`/products${qs}`);
 };
 export const getProductsAnalytics = () => req('/products/analytics/summary');
+export const getStorageInsights = (params = {}) => {
+  const qp = [];
+  Object.entries(params || {}).forEach(([key, value]) => {
+    if (value !== undefined && value !== null && value !== '') {
+      qp.push(`${encodeURIComponent(key)}=${encodeURIComponent(value)}`);
+    }
+  });
+  const qs = qp.length ? `?${qp.join('&')}` : '';
+  return req(`/products/analytics/storage${qs}`);
+};
+export const getStorageLocationDetails = (params = {}) => {
+  const qp = [];
+  Object.entries(params || {}).forEach(([key, value]) => {
+    if (value !== undefined && value !== null && value !== '') {
+      qp.push(`${encodeURIComponent(key)}=${encodeURIComponent(value)}`);
+    }
+  });
+  const qs = qp.length ? `?${qp.join('&')}` : '';
+  return req(`/products/analytics/storage/details${qs}`);
+};
+export const getReplenishmentPlan = (params = {}) => {
+  const qp = [];
+  Object.entries(params || {}).forEach(([key, value]) => {
+    if (value !== undefined && value !== null && value !== '') {
+      qp.push(`${encodeURIComponent(key)}=${encodeURIComponent(value)}`);
+    }
+  });
+  const qs = qp.length ? `?${qp.join('&')}` : '';
+  return req(`/products/analytics/replenishment${qs}`);
+};
 export const createProduct = (data) => req('/products', { method: 'POST', body: JSON.stringify(data) });
 export const updateProduct = (id, data) => req(`/products/${id}`, { method: 'PUT', body: JSON.stringify(data) });
 export const deleteProduct = (id) => req(`/products/${id}`, { method: 'DELETE' });

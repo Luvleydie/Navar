@@ -1,6 +1,7 @@
-import { useEffect, useState, useCallback } from 'react';
-import { useLocation } from 'react-router-dom';
-import { listProducts, createProduct, updateProduct, deleteProduct } from '../lib/api';
+import { useEffect, useState, useCallback, useMemo, useRef } from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
+import { listProducts, createProduct, updateProduct, deleteProduct, getStorageInsights, getReplenishmentPlan } from '../lib/api';
+import { buildLabelLines, buildLabelPayload, buildLabelTitle } from '../lib/labels';
 import { EditIcon, CheckIcon, CloseIcon } from '../components/icons/index.jsx';
 import jsPDF from 'jspdf';
 import 'jspdf-autotable';
@@ -8,9 +9,16 @@ import 'jspdf-autotable';
 import { useUndo } from '../undo/useUndo';
 import DataTable from '../components/DataTable';
 import Pagination from '../components/Pagination';
+import WarehouseInsights from '../components/WarehouseInsights.jsx';
+import ReplenishmentPlan from '../components/ReplenishmentPlan.jsx';
+import ProductLabelPreview from '../components/ProductLabelPreview.jsx';
+import BarcodeBatchPanel from '../components/BarcodeBatchPanel.jsx';
+import { useToast } from '../components/Toast';
 
 export default function Products() {
   const location = useLocation();
+  const navigate = useNavigate();
+  const toast = useToast();
   const undo = useUndo();
   const [items, setItems] = useState([]);
   const [q, setQ] = useState('');
@@ -54,6 +62,84 @@ export default function Products() {
   // Barcode controls
   const [barcodeCount, setBarcodeCount] = useState('');
   const [printingAllBarcodes, setPrintingAllBarcodes] = useState(false);
+  const [printingLocation, setPrintingLocation] = useState('');
+  const [insights, setInsights] = useState(null);
+  const [insightsLoading, setInsightsLoading] = useState(false);
+  const [plan, setPlan] = useState(null);
+  const [planLoading, setPlanLoading] = useState(false);
+  const [planBuffer, setPlanBuffer] = useState(0.25);
+  const [labelProduct, setLabelProduct] = useState(null);
+  const [selectedMap, setSelectedMap] = useState(() => new Map());
+  const [selectionExporting, setSelectionExporting] = useState(false);
+  const [selectionCopying, setSelectionCopying] = useState(false);
+  const [selectionPrinting, setSelectionPrinting] = useState(false);
+  const locationOptions = useMemo(() => {
+    const unique = new Set();
+    items.forEach((item) => {
+      const value = (item.location || item.ubicacion || '').trim();
+      if (value) {
+        unique.add(value);
+      }
+    });
+    return Array.from(unique).sort((a, b) => a.localeCompare(b, 'es'));
+  }, [items]);
+  const headerCheckboxRef = useRef(null);
+  const selectedProducts = useMemo(() => Array.from(selectedMap.values()), [selectedMap]);
+  const allCurrentSelected = useMemo(() => items.length > 0 && items.every((item) => selectedMap.has(item._id)), [items, selectedMap]);
+  const someCurrentSelected = useMemo(() => items.some((item) => selectedMap.has(item._id)), [items, selectedMap]);
+  const onPlanBufferChange = useCallback((value) => {
+    const safe = Math.max(0, Math.min(0.5, Number(value) || 0));
+    setPlanBuffer(safe);
+  }, []);
+
+  const openLabelPreview = useCallback((product) => {
+    setLabelProduct(product);
+  }, []);
+
+  const closeLabelPreview = useCallback(() => {
+    setLabelProduct(null);
+  }, []);
+
+  useEffect(() => {
+    if (!headerCheckboxRef.current) return;
+    headerCheckboxRef.current.indeterminate = someCurrentSelected && !allCurrentSelected;
+  }, [someCurrentSelected, allCurrentSelected]);
+
+  useEffect(() => {
+    setSelectedMap((prev) => {
+      if (!prev.size) return prev;
+      let changed = false;
+      const next = new Map(prev);
+      items.forEach((item) => {
+        if (next.has(item._id) && next.get(item._id) !== item) {
+          next.set(item._id, item);
+          changed = true;
+        }
+      });
+      return changed ? next : prev;
+    });
+  }, [items]);
+
+  useEffect(() => {
+    if (!labelProduct) return;
+    const updated = items.find((item) => item._id === labelProduct._id);
+    if (updated && updated !== labelProduct) {
+      setLabelProduct(updated);
+    }
+  }, [items, labelProduct]);
+
+  const filterParams = useMemo(() => {
+    const params = {};
+    if (q) params.q = q;
+    if (locationFilter) params.location = locationFilter;
+    if (minFrom !== '') params.minFrom = minFrom;
+    if (minTo !== '') params.minTo = minTo;
+    if (cantFrom !== '') params.cantFrom = cantFrom;
+    if (cantTo !== '') params.cantTo = cantTo;
+    if (priceFrom !== '') params.priceFrom = priceFrom;
+    if (priceTo !== '') params.priceTo = priceTo;
+    return params;
+  }, [q, locationFilter, minFrom, minTo, cantFrom, cantTo, priceFrom, priceTo]);
 
   // Bloqueo scroll body cuando modal abierto
   useEffect(()=>{
@@ -75,20 +161,13 @@ export default function Products() {
   const refresh = useCallback(async () => {
     setLoading(true);
     try {
-  const res = await listProducts({
-    q,
-    page,
-    limit,
-    sort,
-    dir,
-    location: locationFilter,
-    minFrom: minFrom||undefined,
-    minTo: minTo||undefined,
-    cantFrom: cantFrom||undefined,
-    cantTo: cantTo||undefined,
-    priceFrom: priceFrom||undefined,
-    priceTo: priceTo||undefined
-  });
+      const res = await listProducts({
+        ...filterParams,
+        page,
+        limit,
+        sort,
+        dir,
+      });
       if (Array.isArray(res)) {
         // Legacy (no pagination server) fallback
         setItems(res);
@@ -102,9 +181,188 @@ export default function Products() {
         setSort(res.sort);
       }
     } finally { setLoading(false); }
-  }, [q, page, limit, sort, dir, locationFilter, minFrom, minTo, cantFrom, cantTo, priceFrom, priceTo]);
+  }, [filterParams, page, limit, sort, dir]);
 
   useEffect(() => { refresh(); }, [refresh]);
+
+  const loadInsights = useCallback(async () => {
+    setInsightsLoading(true);
+    try {
+      const data = await getStorageInsights(filterParams);
+      setInsights(data);
+    } catch (err) {
+      if (err) {
+        toast.push('No se pudieron obtener las métricas del almacén.', { type: 'error' });
+      }
+    } finally {
+      setInsightsLoading(false);
+    }
+  }, [filterParams, toast]);
+
+  useEffect(() => { loadInsights(); }, [loadInsights]);
+
+  const loadReplenishment = useCallback(async () => {
+    setPlanLoading(true);
+    try {
+      const data = await getReplenishmentPlan({ ...filterParams, bufferMultiplier: planBuffer });
+      setPlan(data);
+    } catch (err) {
+      toast.push('No se pudo calcular el plan de reposición.', { type: 'error' });
+    } finally {
+      setPlanLoading(false);
+    }
+  }, [filterParams, planBuffer, toast]);
+
+  useEffect(() => { loadReplenishment(); }, [loadReplenishment]);
+
+  const fetchAllFiltered = useCallback(async (overrides = {}) => {
+    const pageSize = 500;
+    let collected = [];
+    let currentPage = 1;
+    while (true) {
+      const res = await listProducts({
+        ...filterParams,
+        ...overrides,
+        page: currentPage,
+        limit: pageSize,
+        sort,
+        dir,
+      });
+      if (Array.isArray(res)) { collected = res; break; }
+      collected = collected.concat(res.items);
+      if (currentPage >= res.pages) break;
+      currentPage++;
+    }
+    return collected;
+  }, [filterParams, sort, dir]);
+
+  function toggleRowSelection(product) {
+    if (!product?._id) return;
+    setSelectedMap((prev) => {
+      const next = new Map(prev);
+      if (next.has(product._id)) {
+        next.delete(product._id);
+      } else {
+        next.set(product._id, product);
+      }
+      return next;
+    });
+  }
+
+  function toggleAllCurrent(event) {
+    if (event) event.stopPropagation();
+    setSelectedMap((prev) => {
+      const next = new Map(prev);
+      if (allCurrentSelected) {
+        items.forEach((item) => next.delete(item._id));
+      } else {
+        items.forEach((item) => next.set(item._id, item));
+      }
+      return next;
+    });
+  }
+
+  function clearSelection() {
+    setSelectedMap(() => new Map());
+  }
+
+  function buildSelectionSnapshot() {
+    return selectedProducts.map((item) => ({
+      _id: item._id,
+      sku: item.sku,
+      name: item.name,
+      articulo: item.articulo,
+      location: item.location || item.ubicacion || '',
+      cantidad: item.cantidad ?? 0,
+      minStock: item.minStock ?? 0,
+      precio_u: item.precio_u ?? 0,
+      costo_stock: item.costo_stock ?? ((item.cantidad || 0) * (item.precio_u || 0)),
+      barcodePayload: buildLabelPayload(item),
+    }));
+  }
+
+  function printSelectedBatch() {
+    if (!selectedProducts.length) {
+      toast.push('Selecciona al menos un producto para imprimir.', { type: 'warning' });
+      return;
+    }
+    setSelectionPrinting(true);
+    try {
+      openBarcodePrintWindow(selectedProducts, `Códigos de Barra (${selectedProducts.length} seleccionados)`);
+    } finally {
+      setTimeout(() => setSelectionPrinting(false), 120);
+    }
+  }
+
+  function exportSelectionSummary() {
+    if (!selectedProducts.length) {
+      toast.push('Selecciona productos para exportar un resumen.', { type: 'warning' });
+      return;
+    }
+    setSelectionExporting(true);
+    try {
+      const doc = new jsPDF({ orientation: 'portrait', unit: 'pt', format: 'A4' });
+      const now = new Date();
+      const tsFile = now.toISOString().replace(/[-:]/g, '').slice(0, 13).replace('T', '_');
+      const tsText = now.toLocaleString();
+      const snapshot = buildSelectionSnapshot();
+      const totalQty = snapshot.reduce((sum, item) => sum + (Number(item.cantidad) || 0), 0);
+      const totalValue = snapshot.reduce((sum, item) => sum + (Number(item.costo_stock) || 0), 0);
+      const locations = new Set(snapshot.map((item) => (item.location || '').trim() || 'SIN UBICACIÓN'));
+      doc.setFontSize(16); doc.text('Resumen de selección', 40, 40);
+      doc.setFontSize(10); doc.text(`Generado: ${tsText}`, 40, 55);
+      doc.setFontSize(11); doc.text(`Productos: ${snapshot.length}  |  Unidades: ${totalQty}  |  Valor: ${totalValue.toFixed(2)}  |  Ubicaciones: ${locations.size}`, 40, 70);
+      const body = snapshot.map((item) => [
+        item.sku,
+        item.name,
+        item.cantidad,
+        (item.precio_u ?? 0).toFixed(2),
+        (item.costo_stock ?? 0).toFixed(2),
+        item.minStock,
+        item.location || '-'
+      ]);
+      doc.autoTable({
+        head: [['SKU', 'Artículo', 'Cant', 'Precio U', 'Costo', 'Min', 'Ubicación']],
+        body,
+        startY: 88,
+        styles: { fontSize: 9, cellPadding: 4 },
+        headStyles: { fillColor: [4, 120, 87] },
+      });
+      doc.save(`seleccion_productos_${snapshot.length}_${tsFile}.pdf`);
+    } finally {
+      setSelectionExporting(false);
+    }
+  }
+
+  async function copySelectionToClipboard() {
+    if (!selectedProducts.length) {
+      toast.push('Añade productos al lote para copiar el JSON.', { type: 'warning' });
+      return;
+    }
+    setSelectionCopying(true);
+    const snapshot = buildSelectionSnapshot();
+    const text = JSON.stringify(snapshot, null, 2);
+    try {
+      if (typeof navigator !== 'undefined' && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text);
+      } else if (typeof document !== 'undefined') {
+        const el = document.createElement('textarea');
+        el.value = text;
+        el.setAttribute('readonly', '');
+        el.style.position = 'absolute';
+        el.style.left = '-9999px';
+        document.body.appendChild(el);
+        el.select();
+        document.execCommand('copy');
+        document.body.removeChild(el);
+      }
+      toast.push('Lote copiado al portapapeles.', { type: 'success' });
+    } catch (error) {
+      toast.push('No se pudo copiar el lote, intenta de nuevo.', { type: 'error' });
+    } finally {
+      setSelectionCopying(false);
+    }
+  }
 
   async function onCreate(e) {
     e.preventDefault();
@@ -129,6 +387,8 @@ export default function Products() {
     setErrors([]);
     setPage(1); // reset pagina para ver nuevo al inicio
     await refresh();
+    await loadInsights();
+    await loadReplenishment();
   }
 
   function beginCellEdit(product, field){
@@ -158,15 +418,16 @@ export default function Products() {
       if(field==='sku' && (!draftValue || draftValue.trim().length<3)) { setErrors(['SKU mínimo 3 caracteres']); return; }
       if(field==='name' && (!draftValue || draftValue.trim().length<3)) { setErrors(['Nombre mínimo 3 caracteres']); return; }
       if(field==='location'){
-        payload.location = draftValue;
-        payload.ubicacion = draftValue;
+        const normalized = (draftValue || '').trim();
+        payload.location = normalized;
+        payload.ubicacion = normalized;
       } else {
         payload[field] = draftValue;
       }
     }
     await updateProduct(product._id, payload);
-    undo.push({ label: 'Producto actualizado', run: async ()=>{ await updateProduct(product._id, basePrev); await refresh(); } });
-    setEditingCell(null); setDraftValue(''); await refresh();
+    undo.push({ label: 'Producto actualizado', run: async ()=>{ await updateProduct(product._id, basePrev); await refresh(); await loadInsights(); await loadReplenishment(); } });
+    setEditingCell(null); setDraftValue(''); await refresh(); await loadInsights(); await loadReplenishment();
   }
   async function removeProduct(p){
     if (deletingId !== p._id) { setDeletingId(p._id); setTimeout(()=>{ setDeletingId(null); }, 4000); return; }
@@ -174,7 +435,15 @@ export default function Products() {
     const snapshot = { ...p, _id: p._id }; // para recrear con el mismo _id
     undo.push({ label: 'Producto eliminado', run: async ()=>{ await createProduct(snapshot); await refresh(); } });
     setDeletingId(null);
+    setSelectedMap((prev) => {
+      if (!prev.has(p._id)) return prev;
+      const next = new Map(prev);
+      next.delete(p._id);
+      return next;
+    });
     await refresh();
+    await loadInsights();
+    await loadReplenishment();
   }
 
   function validate(values){
@@ -195,12 +464,41 @@ export default function Products() {
     setMinFrom(''); setMinTo('');
     setCantFrom(''); setCantTo('');
     setPriceFrom(''); setPriceTo('');
-    setPage(1); refresh();
+    setPage(1); refresh(); loadInsights(); loadReplenishment();
   }
 
   function onSortChange(k, d){ setSort(k); setDir(d); setPage(1); }
 
   const columns = [
+    {
+      key: '__select__',
+      headerRender: () => (
+        <div className="select-all-cell">
+          <input
+            type="checkbox"
+            ref={headerCheckboxRef}
+            checked={items.length > 0 && allCurrentSelected}
+            onChange={toggleAllCurrent}
+            onClick={(event) => event.stopPropagation()}
+            disabled={items.length === 0}
+            aria-label={allCurrentSelected ? 'Quitar selección de la página' : 'Seleccionar toda la página'}
+          />
+        </div>
+      ),
+      render: (p) => (
+        <div className="select-cell">
+          <input
+            type="checkbox"
+            checked={selectedMap.has(p._id)}
+            onChange={(event) => { event.stopPropagation(); toggleRowSelection(p); }}
+            onClick={(event) => event.stopPropagation()}
+            aria-label={`Seleccionar ${p.name || p.sku}`}
+          />
+        </div>
+      ),
+      width: 44,
+      className: 'col-select',
+    },
     { key:'sku', header:'SKU', sortable:true, render: (p)=> (
       editingCell && editingCell.id===p._id && editingCell.field==='sku' ? (
         <div className="cell-inline">
@@ -270,21 +568,96 @@ export default function Products() {
         </div>
       ))
     },
-    { key:'actions', header:'Ubicación / Acciones', render:(p)=> (
-      editingCell && editingCell.id===p._id && editingCell.field==='location' ? (
-        <div className="cell-inline" style={{width:'100%', justifyContent:'space-between'}}>
-          <input className="sm" value={draftValue} onChange={e=>setDraftValue(e.target.value)} style={{flex:1}} />
-          <div style={{display:'flex', gap:4}}>
-            <button className="icon-btn save" type="button" onClick={()=>saveCell(p)} title="Guardar"><CheckIcon size={16}/></button>
-            <button className="icon-btn cancel" type="button" onClick={cancelCell} title="Cancelar"><CloseIcon size={16}/></button>
+    { key:'labelOps', header:'Etiquetas', width:150, render:(p)=> (
+      <div className="cell-inline" style={{ justifyContent:'flex-start', gap:6 }}>
+        <button
+          className="btn-tonal btn-sm"
+          type="button"
+          onClick={(event) => {
+            event.stopPropagation();
+            openLabelPreview(p);
+          }}
+        >
+          Vista rápida
+        </button>
+        <button
+          className="btn-ghost btn-sm"
+          type="button"
+          onClick={(event) => {
+            event.stopPropagation();
+            const query = p.name || p.sku;
+            navigate(`/labels${query ? `?q=${encodeURIComponent(query)}` : ''}`);
+          }}
+        >
+          Ver página
+        </button>
+      </div>
+    )},
+    { key:'actions', header:'Ubicación / Acciones', render:(p)=> {
+      if (editingCell && editingCell.id===p._id && editingCell.field==='location') {
+        const datalistId = `location-datalist-${p._id}`;
+        const normalizedDraft = (draftValue || '').trim();
+        const selectValue = locationOptions.includes(normalizedDraft) ? normalizedDraft : '__placeholder__';
+        return (
+          <div className="location-edit" style={{ width: '100%' }}>
+            <div className="location-edit-fields">
+              <input
+                className="sm"
+                value={draftValue}
+                onChange={(event) => setDraftValue(event.target.value)}
+                style={{ flex: 1 }}
+                list={datalistId}
+                placeholder="Escribe o selecciona una ubicación"
+              />
+              <datalist id={datalistId}>
+                {locationOptions.map((option) => (
+                  <option key={option} value={option} />
+                ))}
+              </datalist>
+              {locationOptions.length > 0 && (
+                <select
+                  className="sm"
+                  value={selectValue}
+                  onChange={(event) => {
+                    const value = event.target.value;
+                    if (value === '__placeholder__') return;
+                    setDraftValue(value);
+                  }}
+                >
+                  <option value="__placeholder__" disabled>Ubicaciones guardadas</option>
+                  {locationOptions.map((option) => (
+                    <option key={`select-${option}`} value={option}>
+                      {option}
+                    </option>
+                  ))}
+                </select>
+              )}
+            </div>
+            <div className="location-edit-actions">
+              <button className="icon-btn save" type="button" onClick={() => saveCell(p)} title="Guardar">
+                <CheckIcon size={16} />
+              </button>
+              <button className="icon-btn cancel" type="button" onClick={cancelCell} title="Cancelar">
+                <CloseIcon size={16} />
+              </button>
+            </div>
           </div>
+        );
+      }
+      return (
+        <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+          <span style={{ flex: 1, display: 'flex', alignItems: 'center', gap: 4 }}>
+            {p.location || p.ubicacion || '-'}{' '}
+            <button className="icon-btn" type="button" onClick={() => beginCellEdit(p, 'location')} title="Editar ubicación">
+              <EditIcon size={16} />
+            </button>
+          </span>
+          <button className="btn-danger btn-sm" onClick={() => removeProduct(p)}>
+            {deletingId === p._id ? 'Confirmar' : 'Eliminar'}
+          </button>
         </div>
-      ) : (
-        <div style={{display:'flex',gap:6,alignItems:'center'}}>
-          <span style={{flex:1, display:'flex', alignItems:'center', gap:4}}>{p.location || p.ubicacion || '-'} <button className="icon-btn" type="button" onClick={()=>beginCellEdit(p,'location')} title="Editar ubicación"><EditIcon size={16}/></button></span>
-          <button className="btn-danger btn-sm" onClick={()=>removeProduct(p)}>{deletingId===p._id ? 'Confirmar' : 'Eliminar'}</button>
-        </div>
-      )) }
+      );
+    } },
   ];
 
   function exportPDF(){
@@ -322,29 +695,7 @@ export default function Products() {
   async function exportAllPDF(){
     setExportingAll(true);
     try {
-      const pageSize = 500; // batch grande para reducir peticiones
-      let collected = [];
-      let currentPage = 1;
-      while(true){
-        const res = await listProducts({
-          q,
-          page: currentPage,
-          limit: pageSize,
-          sort,
-          dir,
-          location: locationFilter||undefined,
-          minFrom: minFrom||undefined,
-          minTo: minTo||undefined,
-          cantFrom: cantFrom||undefined,
-          cantTo: cantTo||undefined,
-          priceFrom: priceFrom||undefined,
-          priceTo: priceTo||undefined
-        });
-        if(Array.isArray(res)) { collected = res; break; }
-        collected = collected.concat(res.items);
-        if (currentPage >= res.pages) break;
-        currentPage++;
-      }
+      const collected = await fetchAllFiltered();
       const doc = new jsPDF({ orientation:'landscape', unit:'pt', format:'A4' });
       const now = new Date();
       const tsFile = now.toISOString().replace(/[-:]/g,'').slice(0,13).replace('T','_');
@@ -376,31 +727,64 @@ export default function Products() {
       doc.save(`productos_all_${collected.length}_${tsFile}.pdf`);
     } finally { setExportingAll(false); }
   }
-  function buildBarcodeItemsHTML(data){
-    return data.map((p,i)=>`<div class="bc-item"><svg id="bc_${i}"></svg><div class="lbl">${p.sku}<br/><span>${(p.name||'').replace(/</g,'&lt;')}</span></div></div>`).join('');
-  }
   function openBarcodePrintWindow(allData, title){
     const now = new Date();
     const tsText = now.toLocaleString();
+    const dataset = allData.map((product) => ({
+      payload: buildLabelPayload(product),
+      title: buildLabelTitle(product),
+      lines: buildLabelLines(product),
+    }));
     const html = `<!DOCTYPE html><html><head><meta charset='utf-8'/><title>${title}</title><style>
       body{font-family:system-ui,Arial;margin:16px;}
       h1{font-size:18px;margin:0 0 4px;}
       .meta{font-size:10px;color:#555;margin-bottom:12px;}
-      .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;}
-      .bc-item{border:1px solid #ccc;padding:6px;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
-      .bc-item svg{width:100%;height:60px;}
-      .lbl{font-size:10px;text-align:center;margin-top:4px;line-height:1.2;}
+      .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;}
+      .bc-item{border:1px solid #ccc;padding:8px;border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;}
+      .bc-title{font-size:11px;font-weight:600;text-align:center;}
+      .bc-item svg{width:100%;height:64px;}
+      .lbl{font-size:10px;text-align:center;line-height:1.25;color:#333;display:flex;flex-direction:column;gap:2px;}
       @media print {.bc-item{page-break-inside:avoid;}}
     </style></head><body>
       <h1>${title}</h1>
       <div class='meta'>Generado: ${tsText} | Total códigos: ${allData.length}</div>
-      <div class='grid'>${buildBarcodeItemsHTML(allData)}</div>
+      <div class='grid' id='barcode-grid'></div>
       <script src="https://unpkg.com/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
       <script>
         (function(){
-          const data = ${JSON.stringify(allData.map(p=>p.sku))};
-          data.forEach((sku,i)=>{ try { JsBarcode('#bc_'+i, sku, {format:'CODE128', fontSize:12, textAlign:'center', textMargin:2, height:48}); } catch(e){} });
-          window.onload = ()=> setTimeout(()=>window.print(), 300);
+          const data = ${JSON.stringify(dataset)};
+          const grid = document.getElementById('barcode-grid');
+          const svgNS = 'http://www.w3.org/2000/svg';
+          data.forEach((entry, index) => {
+            const item = document.createElement('div');
+            item.className = 'bc-item';
+            const titleEl = document.createElement('div');
+            titleEl.className = 'bc-title';
+            titleEl.textContent = entry.title || 'Producto';
+            item.appendChild(titleEl);
+            const svg = document.createElementNS(svgNS, 'svg');
+            svg.setAttribute('id', 'bc_' + index);
+            item.appendChild(svg);
+            if (Array.isArray(entry.lines) && entry.lines.length) {
+              const details = document.createElement('div');
+              details.className = 'lbl';
+              entry.lines.forEach((line) => {
+                const lineEl = document.createElement('div');
+                lineEl.textContent = line;
+                details.appendChild(lineEl);
+              });
+              item.appendChild(details);
+            }
+            grid.appendChild(item);
+          });
+          data.forEach((entry, index) => {
+            try {
+              JsBarcode('#bc_' + index, entry.payload || '', { format: 'CODE128', fontSize: 12, textAlign: 'center', textMargin: 2, height: 48 });
+            } catch (error) {
+              console.warn('No se pudo generar el código de barras', error);
+            }
+          });
+          window.onload = () => setTimeout(() => window.print(), 320);
         })();
       </script>
     </body></html>`;
@@ -415,34 +799,76 @@ export default function Products() {
     if(countNum !== null && !isNaN(countNum) && countNum>=0){ data = items.slice(0,countNum); }
     openBarcodePrintWindow(data, 'Códigos de Barra (Página actual)');
   }
+
+  function normalizeLocationValue(value){
+    if(!value) return 'SIN UBICACIÓN';
+    const trimmed = String(value).trim();
+    return trimmed.length ? trimmed : 'SIN UBICACIÓN';
+  }
+
   async function printAllBarcodes(){
     setPrintingAllBarcodes(true);
     try {
-      const pageSize = 500;
-      let collected = [];
-      let currentPage = 1;
-      while(true){
-        const res = await listProducts({
-          q,
-          page: currentPage,
-          limit: pageSize,
-          sort,
-          dir,
-          location: locationFilter||undefined,
-          minFrom: minFrom||undefined,
-          minTo: minTo||undefined,
-          cantFrom: cantFrom||undefined,
-          cantTo: cantTo||undefined,
-          priceFrom: priceFrom||undefined,
-          priceTo: priceTo||undefined
-        });
-        if(Array.isArray(res)) { collected = res; break; }
-        collected = collected.concat(res.items);
-        if(currentPage >= res.pages) break;
-        currentPage++;
-      }
+      const collected = await fetchAllFiltered();
       openBarcodePrintWindow(collected, 'Códigos de Barra (Todos filtrados)');
     } finally { setPrintingAllBarcodes(false); }
+  }
+
+  async function printLocationBarcodes(loc){
+    const target = loc?.location || 'SIN UBICACIÓN';
+    setPrintingLocation(target);
+    try {
+      const override = target === 'SIN UBICACIÓN' ? {} : { location: target };
+      const collected = await fetchAllFiltered(override);
+      const filtered = collected.filter((p) => normalizeLocationValue(p.ubicacion || p.location) === target);
+      if (filtered.length === 0) {
+        toast.push('No hay productos disponibles en esa ubicación para generar códigos.', { type: 'warning' });
+        return;
+      }
+      openBarcodePrintWindow(filtered, `Códigos de Barra (${target})`);
+    } catch (err) {
+      toast.push('No se pudieron generar los códigos para esa ubicación.', { type: 'error' });
+    } finally {
+      setPrintingLocation('');
+    }
+  }
+
+  function exportPlanPDF() {
+    if (!plan || !Array.isArray(plan.items) || plan.items.length === 0) return;
+    const doc = new jsPDF({ orientation: 'landscape', unit: 'pt', format: 'A4' });
+    const now = new Date();
+    const tsFile = now.toISOString().replace(/[-:]/g, '').slice(0, 13).replace('T', '_');
+    const tsText = now.toLocaleString();
+    const bufferPct = Math.round(planBuffer * 100);
+    doc.setFontSize(16); doc.text('Plan de reposición', 40, 40);
+    doc.setFontSize(10); doc.text(`Generado: ${tsText}`, 40, 55);
+    doc.setFontSize(11);
+    doc.text(`Margen seguridad: ${bufferPct}%  |  SKU priorizados: ${plan.listed || plan.items.length}  |  Unidades sugeridas: ${plan.totalRecommendedQty || 0}`, 40, 70);
+    const body = plan.items.map((item) => [
+      item.severityLabel,
+      item.sku,
+      item.name,
+      item.location,
+      item.zone,
+      item.qty ?? 0,
+      item.minStock ?? 0,
+      item.recommended ?? 0,
+      (item.estimatedCost ?? 0).toFixed(2),
+      item.coverage === null ? '—' : `${Math.round(item.coverage * 100)}%`,
+    ]);
+    doc.autoTable({
+      head: [['Prioridad', 'SKU', 'Descripción', 'Ubicación', 'Zona', 'Stock', 'Mínimo', 'Sugerido', 'Costo est.', 'Cobertura']],
+      body,
+      startY: 85,
+      styles: { fontSize: 8, cellPadding: 3 },
+      headStyles: { fillColor: [4, 120, 87] },
+    });
+    doc.save(`plan_reposicion_${plan.items.length}_${tsFile}.pdf`);
+  }
+
+  function printPlanBarcodes() {
+    if (!plan || !Array.isArray(plan.items) || plan.items.length === 0) return;
+    openBarcodePrintWindow(plan.items.map((item) => ({ sku: item.sku, name: item.name })), 'Códigos de Barra (Plan de reposición)');
   }
   function printTable(){
     const printWin = window.open('', '_blank');
@@ -542,6 +968,23 @@ export default function Products() {
   <span className="total-badge" aria-label={`Total productos ${total}`}>{total}</span>
       </div>
 
+      <WarehouseInsights
+        insights={insights}
+        filters={filterParams}
+        loading={insightsLoading}
+        onPrintLocation={printLocationBarcodes}
+        printingLocation={printingLocation}
+      />
+
+      <ReplenishmentPlan
+        plan={plan}
+        loading={planLoading}
+        buffer={planBuffer}
+        onBufferChange={onPlanBufferChange}
+        onExport={exportPlanPDF}
+        onPrintBarcodes={printPlanBarcodes}
+      />
+
       <div className="panel" style={{flex:1, minHeight:0, display:'flex', flexDirection:'column', overflow:'hidden'}}>
         <div className="panel-title" style={{marginBottom:0}}>Catálogo</div>
         <div style={{flex:1, minHeight:0, display:'flex', flexDirection:'column'}}>
@@ -555,6 +998,7 @@ export default function Products() {
               loading={loading}
               empty={q ? 'Sin productos que coincidan.' : 'Aún no hay productos.'}
               rowKey={r=>r._id}
+              rowClassName={(row) => (selectedMap.has(row._id) ? 'is-selected' : '')}
             />
           </div>
           <div style={{padding:'8px 4px'}}>
@@ -627,6 +1071,19 @@ export default function Products() {
           </div>
         </div>
       )}
+      <ProductLabelPreview product={labelProduct} onClose={closeLabelPreview} />
+      <BarcodeBatchPanel
+        items={selectedProducts}
+        onToggle={toggleRowSelection}
+        onClear={clearSelection}
+        onPrint={printSelectedBatch}
+        onDownload={exportSelectionSummary}
+        onCopy={copySelectionToClipboard}
+        onPreview={openLabelPreview}
+        busyExport={selectionExporting}
+        busyCopy={selectionCopying}
+        busyPrint={selectionPrinting}
+      />
     </div>
   );
 }
