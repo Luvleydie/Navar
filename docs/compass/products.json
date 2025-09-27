@@ -1,0 +1,44 @@
+[
+  {
+    "_id": { "$oid": "66fdb0011111111111111111" },
+    "sku": "SKU-001",
+    "name": "Caja de cartón mediana",
+    "brand": "Generic",
+    "category": "Empaque",
+    "location": "A1-01",
+    "minStock": 10,
+    "unit": "pz",
+    "barcode": "750000000001",
+    "attributes": { "color": "kraft", "resistencia": "media" },
+    "createdAt": { "$date": "2025-01-01T12:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-01T12:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "66fdb0011111111111111112" },
+    "sku": "SKU-002",
+    "name": "Cinta adhesiva 48mm x 100m",
+    "brand": "SealPro",
+    "category": "Empaque",
+    "location": "A1-02",
+    "minStock": 20,
+    "unit": "pz",
+    "barcode": "750000000002",
+    "attributes": { "color": "transparente", "grosor": "48mm" },
+    "createdAt": { "$date": "2025-01-01T12:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-01T12:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "66fdb0011111111111111113" },
+    "sku": "SKU-003",
+    "name": "Guantes de nitrilo",
+    "brand": "SafetyX",
+    "category": "Seguridad",
+    "location": "B2-10",
+    "minStock": 50,
+    "unit": "pz",
+    "barcode": "750000000003",
+    "attributes": { "talla": "M" },
+    "createdAt": { "$date": "2025-01-01T12:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-01T12:00:00.000Z" }
+  }
+]

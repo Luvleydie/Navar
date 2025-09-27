@@ -1,0 +1,72 @@
+[
+  {
+    "_id": { "$oid": "66fdb0012222222222222201" },
+    "type": "IN",
+    "product": { "$oid": "66fdb0011111111111111111" },
+    "quantity": 100,
+    "reference": "PO-1001",
+    "location": "A1-01",
+    "notes": "Recepción inicial",
+    "user": "system",
+    "metadata": { "carrier": "DHL" },
+    "date": { "$date": "2025-01-02T09:00:00.000Z" },
+    "createdAt": { "$date": "2025-01-02T09:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-02T09:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "66fdb0012222222222222202" },
+    "type": "OUT",
+    "product": { "$oid": "66fdb0011111111111111111" },
+    "quantity": 15,
+    "reference": "WO-2001",
+    "location": "A1-01",
+    "notes": "Salida a producción",
+    "user": "system",
+    "metadata": { "dest": "Línea 1" },
+    "date": { "$date": "2025-01-03T10:30:00.000Z" },
+    "createdAt": { "$date": "2025-01-03T10:30:00.000Z" },
+    "updatedAt": { "$date": "2025-01-03T10:30:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "66fdb0012222222222222203" },
+    "type": "IN",
+    "product": { "$oid": "66fdb0011111111111111112" },
+    "quantity": 200,
+    "reference": "PO-1002",
+    "location": "A1-02",
+    "notes": "Reabastecimiento",
+    "user": "system",
+    "metadata": {},
+    "date": { "$date": "2025-01-04T14:15:00.000Z" },
+    "createdAt": { "$date": "2025-01-04T14:15:00.000Z" },
+    "updatedAt": { "$date": "2025-01-04T14:15:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "66fdb0012222222222222204" },
+    "type": "OUT",
+    "product": { "$oid": "66fdb0011111111111111112" },
+    "quantity": 30,
+    "reference": "WO-2002",
+    "location": "A1-02",
+    "notes": "Consumo de cinta",
+    "user": "system",
+    "metadata": {},
+    "date": { "$date": "2025-01-05T08:00:00.000Z" },
+    "createdAt": { "$date": "2025-01-05T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-05T08:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "66fdb0012222222222222205" },
+    "type": "IN",
+    "product": { "$oid": "66fdb0011111111111111113" },
+    "quantity": 300,
+    "reference": "PO-1003",
+    "location": "B2-10",
+    "notes": "Ingreso de guantes",
+    "user": "system",
+    "metadata": { "lote": "GNT-M-2401" },
+    "date": { "$date": "2025-01-06T12:45:00.000Z" },
+    "createdAt": { "$date": "2025-01-06T12:45:00.000Z" },
+    "updatedAt": { "$date": "2025-01-06T12:45:00.000Z" }
+  }
+]

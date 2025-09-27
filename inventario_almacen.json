@@ -1,0 +1,3859 @@
+[
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO AIRE NEW CASCADIA 03-42776-010",
+    "precio_u": 2577.33,
+    "costo_stock": 0.0,
+    "ubicacion": "E1- A ↑"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE AIRE KENWORTH NEXT GENERATION",
+    "precio_u": 4872.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E1- A ↑"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE AIRE DNP610260",
+    "precio_u": 2055.3228,
+    "costo_stock": 0.0,
+    "ubicacion": "E1- A ↑"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "FILTRO DE COMBUSTIBLE B533771",
+    "precio_u": 314.91,
+    "costo_stock": 629.82,
+    "ubicacion": "E1- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "TAPA PARA FILTRO DE COMBUSTIBLE SF10136",
+    "precio_u": 233.0,
+    "costo_stock": 466.0,
+    "ubicacion": "E1- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "FILTRO PARA UREA UF106FLG",
+    "precio_u": 2020.91,
+    "costo_stock": 4041.82,
+    "ubicacion": "E1- A"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO SEPARADOR DE AGUA FS19915",
+    "precio_u": 666.4,
+    "costo_stock": 0.0,
+    "ubicacion": "E1- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "CARTUCHO DE AIRE TRP AC1001",
+    "precio_u": 778.012,
+    "costo_stock": 778.012,
+    "ubicacion": "E1- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "CARTUCHO SECADOR TRP AC2001",
+    "precio_u": 968.812,
+    "costo_stock": 1937.624,
+    "ubicacion": "E1- B"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE ACEITE LF17511",
+    "precio_u": 661.44,
+    "costo_stock": 0.0,
+    "ubicacion": "E1- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "FILTRO DE ACEITE LF691A",
+    "precio_u": 371.838,
+    "costo_stock": 1487.352,
+    "ubicacion": "E1- C"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "FILTRO DE ACEITE LF14000NN",
+    "precio_u": 683.356,
+    "costo_stock": 2733.424,
+    "ubicacion": "E1- C"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "FILTRO DE COMBUSTIBLE FF5319",
+    "precio_u": 521.27616,
+    "costo_stock": 1563.8284800000001,
+    "ubicacion": "E1-C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "JUEGO DE REPARACION P 5TA RUEDA HLD RK PKT3",
+    "precio_u": 777.95,
+    "costo_stock": 777.95,
+    "ubicacion": "E1-C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "KIT DE RODILLOS Y RESORTES P/ BALATA 415/4707",
+    "precio_u": 319.0,
+    "costo_stock": 638.0,
+    "ubicacion": "E1-D"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "LINEA DE REFRIGERANTE A4722005052",
+    "precio_u": 446.8436,
+    "costo_stock": 1340.5308,
+    "ubicacion": "E1-D"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE RECIRCULACION BOA84032457001",
+    "precio_u": 392.115,
+    "costo_stock": 0.0,
+    "ubicacion": "E1-D"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "KIT DE REPARACION DE BALATA KHD-4515D",
+    "precio_u": 158.04,
+    "costo_stock": 1106.28,
+    "ubicacion": "E1-D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "AISLADOR SOPORTE DEL MOTOR 01-35313-000",
+    "precio_u": 5272.26,
+    "costo_stock": 10544.52,
+    "ubicacion": "E1- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "TORNILLO HEXAGONAL PARA SOPORTE MOTOR 23-14068-080",
+    "precio_u": 48.82,
+    "costo_stock": 0.0,
+    "ubicacion": "E1- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE AIRE D37-1061",
+    "precio_u": 4200.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E1- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE COMBUSTIBLE CUMMINS ISX T680    FF5776FLG",
+    "precio_u": 521.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E1- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO SEPARADOR DE AGUA FS19763FLG",
+    "precio_u": 173.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E1- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE AGUA MOTOR ISM-ISC   WF2127FLG",
+    "precio_u": 234.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E1- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE ACEITE DE MOTOR  CUMMINS LF14000NNFLG",
+    "precio_u": 469.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E1- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "LIQUIDO DE FRENOS A000-989-07-07-1748",
+    "precio_u": 231.85,
+    "costo_stock": 0.0,
+    "ubicacion": "E1- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE AIRE P618478",
+    "precio_u": 2101.07,
+    "costo_stock": 0.0,
+    "ubicacion": "E2- A↑"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "FILTRO PARA CABINA A/C P609422",
+    "precio_u": 120.79,
+    "costo_stock": 362.37,
+    "ubicacion": "E2- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE ACEITE WIX  FL14000",
+    "precio_u": 1157.216,
+    "costo_stock": 1157.216,
+    "ubicacion": "E2- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE COMBUSTIBLE 533721",
+    "precio_u": 733.0,
+    "costo_stock": 733.0,
+    "ubicacion": "E2- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE ACEITE WIX 57909",
+    "precio_u": 464.0,
+    "costo_stock": 464.0,
+    "ubicacion": "E2- B"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE COMBUSTIBLE  A4711800209",
+    "precio_u": 572.08,
+    "costo_stock": 0.0,
+    "ubicacion": "E2- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "FILTRO DE DIRECCION WIX 51487",
+    "precio_u": 434.186,
+    "costo_stock": 868.372,
+    "ubicacion": "E2- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "FILTRO SEPARADOR DE AGUA FLEETGUARD FS20083",
+    "precio_u": 2035.6,
+    "costo_stock": 8142.4,
+    "ubicacion": "E2- B"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "FILTRO ACEITE FLEETGUARD LF3620",
+    "precio_u": 464.0,
+    "costo_stock": 2320.0,
+    "ubicacion": "E2-C"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "FILTRO DE COMBUSTIBLE FLEETGUARD  FF5206",
+    "precio_u": 150.3,
+    "costo_stock": 751.5,
+    "ubicacion": "E2-C"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "FILTRO DE COMBUSTIBLE WIX 33651",
+    "precio_u": 133.57,
+    "costo_stock": 400.71,
+    "ubicacion": "E2- C"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO SEPARADOR DE AGUA FLEETGUARD FS19932",
+    "precio_u": 313.7568,
+    "costo_stock": 0.0,
+    "ubicacion": "E2- C"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE COMBUSTIBLE DONALDSON P551011",
+    "precio_u": 722.59,
+    "costo_stock": 0.0,
+    "ubicacion": "E2- D"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "CARTUCHO DE FILTRO A0001421089",
+    "precio_u": 1639.46,
+    "costo_stock": 4918.38,
+    "ubicacion": "E2- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FUNDA PORTA GAVILAN S-28890",
+    "precio_u": 928.93,
+    "costo_stock": 928.93,
+    "ubicacion": "E2- D"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "AISLADOR SUPERIOR FRONTAL  01-33963-000",
+    "precio_u": 557.65,
+    "costo_stock": 2230.6,
+    "ubicacion": "E2- E"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "AISLADOR INFERIOR FRONTAL  01-33964-000",
+    "precio_u": 402.92,
+    "costo_stock": 1611.68,
+    "ubicacion": "E2- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "SOPORTE FRONTAL CABINA 18-68767-000",
+    "precio_u": 1108.55,
+    "costo_stock": 0.0,
+    "ubicacion": "E2- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "SOPORTE TRASERO CABINA 18-59922-000",
+    "precio_u": 3035.66,
+    "costo_stock": 0.0,
+    "ubicacion": "E2- E"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "TERMOSTATO PARA MOTOR DD15 A4712007515",
+    "precio_u": 3472.32,
+    "costo_stock": 6944.64,
+    "ubicacion": "E2- E"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "LIGA PARA TERMOSTATO PARA MOTOR DD15 A4722030080",
+    "precio_u": 140.6,
+    "costo_stock": 281.2,
+    "ubicacion": "E2- E"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE AIRE DONALDSON P153551",
+    "precio_u": 1003.4348,
+    "costo_stock": 1003.4348,
+    "ubicacion": "E3- A↑"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "FILTRO SECADOR DE AIRE MANN TB1374X",
+    "precio_u": 720.0,
+    "costo_stock": 5760.0,
+    "ubicacion": "E3- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "FILTRO DE ACEITE WIX 24050",
+    "precio_u": 426.242,
+    "costo_stock": 852.484,
+    "ubicacion": "E3- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO SECADOR DE AIRE 107794",
+    "precio_u": 805.04,
+    "costo_stock": 805.04,
+    "ubicacion": "E3- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO HIDRAULICO FLEETGUARD HF35387",
+    "precio_u": 440.8,
+    "costo_stock": 440.8,
+    "ubicacion": "E3- B"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE ACEITE    LF17810",
+    "precio_u": 482.16,
+    "costo_stock": 0.0,
+    "ubicacion": "E3- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO HIDRAULICO  FLEETGUARD 87904F",
+    "precio_u": 789.5456,
+    "costo_stock": 789.5456,
+    "ubicacion": "E3- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE COMBUSTIBLE WIX 33721",
+    "precio_u": 582.72368,
+    "costo_stock": 582.72368,
+    "ubicacion": "E3- B"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "FILTRO DE COMBUSTIBLE WIX 533657",
+    "precio_u": 404.86,
+    "costo_stock": 4048.6000000000004,
+    "ubicacion": "E3- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "FILTRO SEPARADOR FLEETGUARD FS20176",
+    "precio_u": 661.31,
+    "costo_stock": 1983.9299999999998,
+    "ubicacion": "E3-C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO PARA COMBUSTIBLE CAT 32A6201020",
+    "precio_u": 864.869,
+    "costo_stock": 864.869,
+    "ubicacion": "E3-C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO SECADOR DE AIRE MERITOR R955107796N",
+    "precio_u": 3601.4984,
+    "costo_stock": 3601.4984,
+    "ubicacion": "E3-C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "CARTUCHO DE FILTRO DE ACEITE DONALDSON P551005",
+    "precio_u": 841.9,
+    "costo_stock": 841.9,
+    "ubicacion": "E3- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO SEPARADOR DE COMBUSTIBLE FS19557",
+    "precio_u": 403.12,
+    "costo_stock": 403.12,
+    "ubicacion": "E3-D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE AGUA WIX 24071",
+    "precio_u": 250.0,
+    "costo_stock": 250.0,
+    "ubicacion": "E3-D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "PEDAL CLUTCH WAB 96500112080",
+    "precio_u": 11593.13,
+    "costo_stock": 11593.13,
+    "ubicacion": "E3-E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "KIT DE FILTRO DE COMBUSTIBLE FLEETGUARD FK13850NN",
+    "precio_u": 1617.28,
+    "costo_stock": 0.0,
+    "ubicacion": "E4- A↑"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILTRO DE ACEITE WIX 51970",
+    "precio_u": 464.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E4- A"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "FILRO DE ACEITE WIX  51749",
+    "precio_u": 754.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E4- A"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "FILTRO DE COMBUSTIBLE FLEETGURAD FF5319",
+    "precio_u": 354.03,
+    "costo_stock": 1770.1499999999999,
+    "ubicacion": "E4- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "FILTRO DE COMBUSTIBLE WIX 33674",
+    "precio_u": 464.0,
+    "costo_stock": 928.0,
+    "ubicacion": "E4- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE AGUA FLEETGUARD WF2108",
+    "precio_u": 181.7488,
+    "costo_stock": 181.7488,
+    "ubicacion": "E4- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE AGUA FLEETGUARD WF2073",
+    "precio_u": 189.43,
+    "costo_stock": 189.43,
+    "ubicacion": "E4- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE COMBUSTIBLE DONALDSON P556916",
+    "precio_u": 151.78,
+    "costo_stock": 151.78,
+    "ubicacion": "E4- B"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "FILTRO DE COMBUSTIBLE FLEETGUARD FF5206",
+    "precio_u": 268.92,
+    "costo_stock": 1882.44,
+    "ubicacion": "E4- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "FILTRO SEPARADOR DE AGUA FLEETGUARD FS19932",
+    "precio_u": 344.2648,
+    "costo_stock": 1032.7944,
+    "ubicacion": "E4- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "FILTRO DE ACEITE LF3620",
+    "precio_u": 464.0,
+    "costo_stock": 1856.0,
+    "ubicacion": "E4- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "FILTRO DE DIRECCION MAN 349619",
+    "precio_u": 220.1,
+    "costo_stock": 440.2,
+    "ubicacion": "E4- C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "FILTRO DE ACEITE WIX  57746XD",
+    "precio_u": 574.954,
+    "costo_stock": 1149.908,
+    "ubicacion": "E4- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE DIRECCION FLEETGUARD LF637",
+    "precio_u": 198.5456,
+    "costo_stock": 198.5456,
+    "ubicacion": "E4- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE COMBUSTIBLE WIX 24050",
+    "precio_u": 426.242,
+    "costo_stock": 426.242,
+    "ubicacion": "E4- C"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "LUBE FILTER  LF691A",
+    "precio_u": 338.8592,
+    "costo_stock": 1016.5776,
+    "ubicacion": "E4- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE COMBUSTIBLE FLEETGUARD 533401",
+    "precio_u": 188.4768,
+    "costo_stock": 188.4768,
+    "ubicacion": "E4- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "EXTENSION PARA MANGUERA DE AIRE ROJA Y AZUL",
+    "precio_u": 415.7788,
+    "costo_stock": 831.5576,
+    "ubicacion": "E4- E"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "ESTRIBO PARA KENWORTH T800",
+    "precio_u": 1143.3772,
+    "costo_stock": 1143.3772,
+    "ubicacion": "E5-A ↑"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "BARRA DE ACERO PARA AJUSTE DE BANDAS",
+    "precio_u": 639.32,
+    "costo_stock": 0.0,
+    "ubicacion": "E5-A ↑"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BANDA PARA MOTOR DD15 A4729933396",
+    "precio_u": 671.91,
+    "costo_stock": 671.91,
+    "ubicacion": "E5- A"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BANDA PARA MOTOR DD15 01-32731-635",
+    "precio_u": 829.77,
+    "costo_stock": 3319.08,
+    "ubicacion": "E5- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BALERO BCA FEDERAL MOGUL WJ-162116",
+    "precio_u": 326.56,
+    "costo_stock": 326.56,
+    "ubicacion": "E5- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BALERO BCA  HM-212047",
+    "precio_u": 692.2996,
+    "costo_stock": 692.2996,
+    "ubicacion": "E5- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BALERO TIMKEN  JLM-506810",
+    "precio_u": 596.414,
+    "costo_stock": 1192.828,
+    "ubicacion": "E5- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BALERO TIMKEN  JLM-104910",
+    "precio_u": 378.5196,
+    "costo_stock": 757.0392,
+    "ubicacion": "E5- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BALERO SKF  355N",
+    "precio_u": 616.482,
+    "costo_stock": 1232.964,
+    "ubicacion": "E5- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BALERO TIMKEN  LM-48510",
+    "precio_u": 183.58,
+    "costo_stock": 367.16,
+    "ubicacion": "E5- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BALERO TIMKEN LM-48548",
+    "precio_u": 203.8764,
+    "costo_stock": 407.7528,
+    "ubicacion": "E5- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BALERO SKF X161T",
+    "precio_u": 360.0,
+    "costo_stock": 720.0,
+    "ubicacion": "E5- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BALERO TIMKEN  592A",
+    "precio_u": 541.49,
+    "costo_stock": 1082.98,
+    "ubicacion": "E5- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "BALERO TIMKEN HM-212011",
+    "precio_u": 414.47,
+    "costo_stock": 1243.41,
+    "ubicacion": "E5- B"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "BALERO TIMKEN  580/572",
+    "precio_u": 436.79,
+    "costo_stock": 4367.900000000001,
+    "ubicacion": "E5- B"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "BALERO TIMKEN  HM-212047",
+    "precio_u": 604.0,
+    "costo_stock": 3020.0,
+    "ubicacion": "E5- B"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "BALERO TIMKEN  594A/592A",
+    "precio_u": 541.49,
+    "costo_stock": 5414.9,
+    "ubicacion": "E5- B"
+  },
+  {
+    "cantidad": 13,
+    "articulo": "KIT DE REPARACION DE GAVILAN HENDRICKSON S-28890",
+    "precio_u": 915.1356,
+    "costo_stock": 11896.762799999999,
+    "ubicacion": "E5- C"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "BALATAS HENDRICKSON TDAKIT2252L2CG",
+    "precio_u": 3967.2,
+    "costo_stock": 27770.399999999998,
+    "ubicacion": "E5- C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "KIT DE BUJE TRIFUNCIONAL  HENDRIKSON S-24691",
+    "precio_u": 3053.57,
+    "costo_stock": 6107.14,
+    "ubicacion": "E5- D"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "RONDANA DE PLASTICO P/ BUJE TRIFUNCIONAL 24691",
+    "precio_u": 296.032,
+    "costo_stock": 1184.128,
+    "ubicacion": "E5- D"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "MANIVELAS",
+    "precio_u": 423.864,
+    "costo_stock": 2967.048,
+    "ubicacion": "E5- E"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "GANCHO TIRON P/ CASCADIA",
+    "precio_u": 2290.4896,
+    "costo_stock": 4580.9792,
+    "ubicacion": "E5- E"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "RETEN STEMCO 373-0143",
+    "precio_u": 449.73,
+    "costo_stock": 4497.3,
+    "ubicacion": "E6- A"
+  },
+  {
+    "cantidad": 12,
+    "articulo": "RETEN STEMCO 373-0123",
+    "precio_u": 670.27,
+    "costo_stock": 8043.24,
+    "ubicacion": "E6- A"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "RETEN STEMCO 393-0173",
+    "precio_u": 495.36,
+    "costo_stock": 2972.16,
+    "ubicacion": "E6- A"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "RETEN STEMCO 383-0136",
+    "precio_u": 513.184,
+    "costo_stock": 4618.656,
+    "ubicacion": "E6- A"
+  },
+  {
+    "cantidad": 11,
+    "articulo": "RETEN FM  370001A",
+    "precio_u": 348.0,
+    "costo_stock": 3828.0,
+    "ubicacion": "E6- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "RETEN SKF 42623PRO",
+    "precio_u": 219.24,
+    "costo_stock": 438.48,
+    "ubicacion": "E6- A"
+  },
+  {
+    "cantidad": 11,
+    "articulo": "BALERO TIMKEN  SET414",
+    "precio_u": 1405.0,
+    "costo_stock": 15455.0,
+    "ubicacion": "E6- B"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "BALERO TIMKEN  SET413",
+    "precio_u": 808.0,
+    "costo_stock": 7272.0,
+    "ubicacion": "E6- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BALERO TIMKEN  3720",
+    "precio_u": 234.958,
+    "costo_stock": 234.958,
+    "ubicacion": "E6- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BALERO TIMKEN  NP435398",
+    "precio_u": 374.33,
+    "costo_stock": 748.66,
+    "ubicacion": "E6- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "TUBO DE ALTA PRESION DE COMBUSTIBLE A4700781710",
+    "precio_u": 1209.67,
+    "costo_stock": 1209.67,
+    "ubicacion": "E6- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "TUBO DE ALTA PRESION DE COMBUSTIBLE A4700781810",
+    "precio_u": 1209.67,
+    "costo_stock": 1209.67,
+    "ubicacion": "E6- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "TUERCA PARA YUGO FULLER FUL21973",
+    "precio_u": 410.57,
+    "costo_stock": 410.57,
+    "ubicacion": "E6- C"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "KIT DE TORNILLO DE BUJE TRIFUNCIONAL S-24679",
+    "precio_u": 654.21558,
+    "costo_stock": 2616.86232,
+    "ubicacion": "E6- D"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "RONDANA CONCENTRICA S-20924 / 105.445",
+    "precio_u": 542.3,
+    "costo_stock": 2169.2,
+    "ubicacion": "E6- D"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "RONDANA EXCENTRICA S-20925 / 105.458",
+    "precio_u": 542.3,
+    "costo_stock": 2169.2,
+    "ubicacion": "E6- D"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "BUJE PARA BARRA DE TORSION HENDRIKSON 47691000L",
+    "precio_u": 415.996,
+    "costo_stock": 3327.968,
+    "ubicacion": "E6- D"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "KIT DE BUJE TRIFUNCIONAL HENDRIKSON S-24691 (INCOM)",
+    "precio_u": 3698.1148,
+    "costo_stock": 14792.4592,
+    "ubicacion": "E6- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "AMORTIGUADOR HENDRIKSON PARA SUSPENSION A20126",
+    "precio_u": 1529.9472,
+    "costo_stock": 1529.9472,
+    "ubicacion": "E6- D"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "ARGOLLAS",
+    "precio_u": 4458.5,
+    "costo_stock": 22292.5,
+    "ubicacion": "E6- E"
+  },
+  {
+    "cantidad": 6.5,
+    "articulo": "PORTA LODERAS CROMADAS Y NEGRAS",
+    "precio_u": 2143.24,
+    "costo_stock": 13931.059999999998,
+    "ubicacion": "E7- A↑"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "KIT DE TAPA PARA TAPA DE MAZA  359-5999",
+    "precio_u": 229.27,
+    "costo_stock": 2063.4300000000003,
+    "ubicacion": "E7- A"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "TAPA HENDRICKSON 6\" 3404195",
+    "precio_u": 248.2748,
+    "costo_stock": 0.0,
+    "ubicacion": "E7- A"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "RETEN DOBLE  372-7092",
+    "precio_u": 874.36,
+    "costo_stock": 6120.52,
+    "ubicacion": "E7- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "RETEN STEMCO  320-2106",
+    "precio_u": 1002.0,
+    "costo_stock": 1002.0,
+    "ubicacion": "E7- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "RETEN NACIONAL N-370036-A",
+    "precio_u": 1000.5,
+    "costo_stock": 1000.5,
+    "ubicacion": "E7- A"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "JUEGO DE PERNOS PARA DIRECCION",
+    "precio_u": 4012.1,
+    "costo_stock": 0.0,
+    "ubicacion": "E7- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "GANCHO TIRON",
+    "precio_u": 7322.25,
+    "costo_stock": 14644.5,
+    "ubicacion": "E7- E"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "PERNO REY",
+    "precio_u": 1735.2672,
+    "costo_stock": 5205.8016,
+    "ubicacion": "E7- E"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BANCO QUINTA RUEDA",
+    "precio_u": 3323.8,
+    "costo_stock": 13295.2,
+    "ubicacion": "E6 Y 7- E"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "EMPAQUE PARA CARTER MOTOR DD15",
+    "precio_u": 340.0,
+    "costo_stock": 2040.0,
+    "ubicacion": "E7- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "SELLO DE LINEA DE COMBUSTIBLE A4720780480",
+    "precio_u": 97.04,
+    "costo_stock": 291.12,
+    "ubicacion": "E7- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "REPUESTO PARA CAJA DE DIRECCION TAS850005",
+    "precio_u": 2569.28,
+    "costo_stock": 2569.28,
+    "ubicacion": "E7- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FAN CLUTCH  995543",
+    "precio_u": 17722.27,
+    "costo_stock": 17722.27,
+    "ubicacion": "E7- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "SET METALES MOTOR N14 B3801106",
+    "precio_u": 1032.0172,
+    "costo_stock": 1032.0172,
+    "ubicacion": "E7- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "SENSOR DE PRESION 4921493",
+    "precio_u": 290.0,
+    "costo_stock": 290.0,
+    "ubicacion": "E7- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "RETEN DE CIGÜEÑAL CUMMINS 48845",
+    "precio_u": 151.902,
+    "costo_stock": 303.804,
+    "ubicacion": "E7- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "PISTA PARA RETEN DE CIGÜEÑAL CUMMINS 3006742",
+    "precio_u": 635.7,
+    "costo_stock": 635.7,
+    "ubicacion": "E7- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "CABEZA DE PISTON CUMMINS 35866",
+    "precio_u": 332.0,
+    "costo_stock": 332.0,
+    "ubicacion": "E7- B"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "AMORTIGUADOR DE CABINA 18-69674-000",
+    "precio_u": 469.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E7- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "AMORTIGUADOR 85724",
+    "precio_u": 1243.2764,
+    "costo_stock": 3729.8292,
+    "ubicacion": "E7- C"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "AMORTIGUADOR 83127",
+    "precio_u": 775.58,
+    "costo_stock": 6204.64,
+    "ubicacion": "E7- C"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "AMORTIGUADOR 83148",
+    "precio_u": 1078.7304,
+    "costo_stock": 4314.9216,
+    "ubicacion": "E7- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "CRUCETA PARA FLECHA MERITOR ZDRCP280x",
+    "precio_u": 447.3076,
+    "costo_stock": 447.3076,
+    "ubicacion": "E7- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "CRUCETA PARA FLECHA MERITOR ZDRCP281x",
+    "precio_u": 781.1788,
+    "costo_stock": 781.1788,
+    "ubicacion": "E7- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "KIT DE PERNOS DE DIRECCION SPICER 328747",
+    "precio_u": 7540.0,
+    "costo_stock": 7540.0,
+    "ubicacion": "E7-D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "AMORTIGUADOR MO-74029",
+    "precio_u": 1999.84,
+    "costo_stock": 3999.68,
+    "ubicacion": "E7- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "DEPOSITO DE AGUA CASCADIA NEW GENERATION",
+    "precio_u": 2600.2,
+    "costo_stock": 5200.4,
+    "ubicacion": "E8- A ↑"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "TAPA DE MAZA AZ-04075G",
+    "precio_u": 229.27,
+    "costo_stock": 1375.6200000000001,
+    "ubicacion": "E8- A"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "TAPA DE MAZA STEMCO 343-4370",
+    "precio_u": 2146.8004,
+    "costo_stock": 6440.4012,
+    "ubicacion": "E8- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "TAPA DE MAZA STEMCO 650-0539",
+    "precio_u": 2049.9752,
+    "costo_stock": 2049.9752,
+    "ubicacion": "E8- A"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "MTS MANGUERA DE SILICON MS-RC-38",
+    "precio_u": 220.0,
+    "costo_stock": 880.0,
+    "ubicacion": "E8- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "TUBO GUIA PARA VAYONETA A4720182416",
+    "precio_u": 224.28,
+    "costo_stock": 224.28,
+    "ubicacion": "E8- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "MANGUERAS POST ENFRIADOR 57513",
+    "precio_u": 673.0784,
+    "costo_stock": 2692.3136,
+    "ubicacion": "E8- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BOMBA DE TRANSFERENCIA DE COMBUSTIBLE 105-2508",
+    "precio_u": 879.8832,
+    "costo_stock": 879.8832,
+    "ubicacion": "E8- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "ARNES DE INYECTORES PARA CATERPILLAR C15",
+    "precio_u": 12585.2692,
+    "costo_stock": 12585.2692,
+    "ubicacion": "E8- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "TERMOSTATO CATERPILLAR 247-7133",
+    "precio_u": 2972.5,
+    "costo_stock": 5945.0,
+    "ubicacion": "E8-B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "LINEA DE REFRIGERANTE A4722004251",
+    "precio_u": 2612.54,
+    "costo_stock": 7837.62,
+    "ubicacion": "E8-B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "AMORTIGUADOR GRC-HD 85724",
+    "precio_u": 1924.208,
+    "costo_stock": 3848.416,
+    "ubicacion": "E8- C"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "AMORTIGUADOR GRC-HD 85000",
+    "precio_u": 867.14,
+    "costo_stock": 6937.12,
+    "ubicacion": "E8- C"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "AMORTIGUADOR GRC-HD 85001",
+    "precio_u": 1095.68,
+    "costo_stock": 4382.72,
+    "ubicacion": "E8- C"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "AMORTIGUADOR INTERNATIONAL H60675003L",
+    "precio_u": 2057.3992,
+    "costo_stock": 12344.395199999999,
+    "ubicacion": "E8- D"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "AMORTIGUADOR MONROE 74454MM",
+    "precio_u": 195.2292,
+    "costo_stock": 780.9168,
+    "ubicacion": "E8- D"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "AMORTIGUADOR MONROE 65148MM",
+    "precio_u": 942.268,
+    "costo_stock": 9422.68,
+    "ubicacion": "E8- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "ESPEJO LATERAL PARA CASCADIA",
+    "precio_u": 5393.0,
+    "costo_stock": 5393.0,
+    "ubicacion": "E9- A↑"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "ESPEJO LATERAL PARA CASCADIA CLASICO",
+    "precio_u": 2092.64,
+    "costo_stock": 0.0,
+    "ubicacion": "E9- A↑"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "VOLANTES PARA KENWORTH",
+    "precio_u": 3658.0,
+    "costo_stock": 7316.0,
+    "ubicacion": "E9- A↑"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "KIT DE REPARACION DE CABEZA DE COMPRESOR  107516-B",
+    "precio_u": 536.094,
+    "costo_stock": 536.094,
+    "ubicacion": "E9- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "VALVULA DE RETENCION BENDIX 800372",
+    "precio_u": 470.032,
+    "costo_stock": 470.032,
+    "ubicacion": "E9- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "INDICADOR DE BAJA PRESION BENDIX 288004",
+    "precio_u": 557.06,
+    "costo_stock": 557.06,
+    "ubicacion": "E9- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "REPUESTO DE GOBERNADOR BENDIX 276121",
+    "precio_u": 1624.0,
+    "costo_stock": 1624.0,
+    "ubicacion": "E9- A"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "REPUESTO DE GOBERNADOR BENDIX 276121-N",
+    "precio_u": 506.3864,
+    "costo_stock": 1519.1592,
+    "ubicacion": "E9- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "VALVULA DE LIBERACION RAPIDA BENDIX 289714-N",
+    "precio_u": 115.7448,
+    "costo_stock": 115.7448,
+    "ubicacion": "E9- A"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "VALVULA DE FRENO BENDIX KO33221",
+    "precio_u": 2656.426,
+    "costo_stock": 10625.704,
+    "ubicacion": "E9- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "VALVULA CONTROL SEALCO 110700",
+    "precio_u": 2162.82,
+    "costo_stock": 2162.82,
+    "ubicacion": "E9- A"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "SOPORTE PARA VALVULA TREVS227",
+    "precio_u": 1956.92,
+    "costo_stock": 0.0,
+    "ubicacion": "E9- A"
+  },
+  {
+    "cantidad": 24,
+    "articulo": "KIT MENOR DE ZAPATA EMBALATADA MERITOR 4515",
+    "precio_u": 492.754166666666,
+    "costo_stock": 11826.099999999984,
+    "ubicacion": "E9- B"
+  },
+  {
+    "cantidad": 82,
+    "articulo": "BANDAS DE AMARRE KINEDYNE",
+    "precio_u": 307.4,
+    "costo_stock": 25206.8,
+    "ubicacion": "E9- B"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "JUEGO DE MUELAS PARA QUINTA RUEDA 351-07296",
+    "precio_u": 6559.0,
+    "costo_stock": 32795.0,
+    "ubicacion": "E9- C"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "ROTOCHAMBER SENCILLO",
+    "precio_u": 608.025,
+    "costo_stock": 5472.224999999999,
+    "ubicacion": "E9- C"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "GANCHO TIRON PREMIER 2200A",
+    "precio_u": 944.182,
+    "costo_stock": 4720.91,
+    "ubicacion": "E9- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "DEPOSITO PARA LIMPIAPARABRISAS CASCADIA NEW GENERATION",
+    "precio_u": 906.01,
+    "costo_stock": 1812.02,
+    "ubicacion": "E10- A↑"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "KIT SISTEMA ABS BENDIX  970748",
+    "precio_u": 8207.92,
+    "costo_stock": 16415.84,
+    "ubicacion": "E10- A Y E15-E"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "VALVULA DE ESTACIONAMIENTO BENDIX 800517",
+    "precio_u": 5727.0,
+    "costo_stock": 11454.0,
+    "ubicacion": "E10- A"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "BALATAS 5018",
+    "precio_u": 517.91,
+    "costo_stock": 3625.37,
+    "ubicacion": "E10- C"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "ZAPATA PARA BALATA 4709",
+    "precio_u": 698.3,
+    "costo_stock": 6983.0,
+    "ubicacion": "E10- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FAN CLUTCH HORTON KNS020005483",
+    "precio_u": 9177.7228,
+    "costo_stock": 9177.7228,
+    "ubicacion": "E10- D"
+  },
+  {
+    "cantidad": 27,
+    "articulo": "MATRACAS PARA BANDA KYNEDINE 7820",
+    "precio_u": 516.7104,
+    "costo_stock": 13951.180800000002,
+    "ubicacion": "E10- D"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "DEPOSITO DE AGUA CASCADIA CLASICO",
+    "precio_u": 2253.58,
+    "costo_stock": 0.0,
+    "ubicacion": "E11- A"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "ABRAZADERAS PARA CINCHOS 5\" EAN1092",
+    "precio_u": 87.0,
+    "costo_stock": 348.0,
+    "ubicacion": "E11- A"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "PIPA PARA ESCAPE EPN1424",
+    "precio_u": 1160.0,
+    "costo_stock": 5800.0,
+    "ubicacion": "E11- A"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "ABRAZADERA DE ESCAPE TIPU U 5\"     UC-500",
+    "precio_u": 579.5128,
+    "costo_stock": 0.0,
+    "ubicacion": "E11- A"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "ABRAZADERA PARA ESCAPE ATM-BCS-500",
+    "precio_u": 278.6192,
+    "costo_stock": 1114.4768,
+    "ubicacion": "E11- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "VALVULA PARA BOLSA RETRACTIL RAM AC84M1",
+    "precio_u": 1050.4032,
+    "costo_stock": 1050.4032,
+    "ubicacion": "E11- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "SENSOR PARA CLUTCH WABCO 9650010092",
+    "precio_u": 1770.34,
+    "costo_stock": 1770.34,
+    "ubicacion": "E11- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "MANGUERA PARA  CLUTCH HIDRAULICO WABCO 4006110150",
+    "precio_u": 1614.72,
+    "costo_stock": 3229.44,
+    "ubicacion": "E11- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "MANGUERA PARA COLLARIN DE CLUTCH",
+    "precio_u": 653.2,
+    "costo_stock": 653.2,
+    "ubicacion": "E11- A"
+  },
+  {
+    "cantidad": 49,
+    "articulo": "RODILLO PARA BALATA",
+    "precio_u": 40.53,
+    "costo_stock": 1985.97,
+    "ubicacion": "E11- B"
+  },
+  {
+    "cantidad": 27,
+    "articulo": "MATRACA KINEDYNE 4\" X 27FT",
+    "precio_u": 44.3584,
+    "costo_stock": 1197.6768000000002,
+    "ubicacion": "E11- B"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "BANDAS GRANDES AAR-76M",
+    "precio_u": 13.55,
+    "costo_stock": 67.75,
+    "ubicacion": "E11- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "VALVULA NIVELADORA HENDRIKSON 58994-025",
+    "precio_u": 1978.3568,
+    "costo_stock": 3956.7136,
+    "ubicacion": "E11- B"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "MATRACA MERITOR 278323",
+    "precio_u": 657.6968,
+    "costo_stock": 0.0,
+    "ubicacion": "E11- C"
+  },
+  {
+    "cantidad": 20,
+    "articulo": "EMPAQUES PARA MAZA",
+    "precio_u": 40.7,
+    "costo_stock": 814.0,
+    "ubicacion": "E11- C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "TAPA PARA MAZA HENDRIKSON HPB3404195",
+    "precio_u": 143.28,
+    "costo_stock": 286.56,
+    "ubicacion": "E11- C"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "JUEGO DE BALATAS AMERICAN BRAKE 4515",
+    "precio_u": 951.93,
+    "costo_stock": 3807.72,
+    "ubicacion": "E11- C"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "JUEGO DE BALATAS ROCKWELL 4709",
+    "precio_u": 800.0,
+    "costo_stock": 4000.0,
+    "ubicacion": "E11- C"
+  },
+  {
+    "cantidad": 12,
+    "articulo": "JUEGO DE BALATAS MAERICAN BRAKE/ROCKWELL 4720",
+    "precio_u": 706.788,
+    "costo_stock": 8481.456,
+    "ubicacion": "E11-C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "YUGO SPICER C6-4-279-21",
+    "precio_u": 2800.82,
+    "costo_stock": 2800.82,
+    "ubicacion": "E11- D"
+  },
+  {
+    "cantidad": 20,
+    "articulo": "MATRACA PARA BANDAS SOLDABLE",
+    "precio_u": 574.2,
+    "costo_stock": 11484.0,
+    "ubicacion": "E11- D"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "MATRACA PARA BANDA ATORNILLABLE 1503",
+    "precio_u": 487.0,
+    "costo_stock": 2435.0,
+    "ubicacion": "E11- D"
+  },
+  {
+    "cantidad": 11,
+    "articulo": "MATRACAS PARA BANDA 2272 KGS",
+    "precio_u": 516.0,
+    "costo_stock": 5676.0,
+    "ubicacion": "E11- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "MATRACAS PARA BANDA CHINA 02/07 25000 KGS",
+    "precio_u": 623.21,
+    "costo_stock": 1246.42,
+    "ubicacion": "E11- D"
+  },
+  {
+    "cantidad": 24,
+    "articulo": "CANDADO PARA ZAPATA",
+    "precio_u": 50.0,
+    "costo_stock": 1200.0,
+    "ubicacion": "E12- COLUMNA"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "VALVULA PROTECTORA DE PRESION  PH 369PPV001",
+    "precio_u": 726.63,
+    "costo_stock": 1453.26,
+    "ubicacion": "E12- A"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "TAPA PARA MAZA HPB3404195",
+    "precio_u": 143.28,
+    "costo_stock": 429.84000000000003,
+    "ubicacion": "E12- A"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "REPUESTO DE VALVULA NEW STAR S-9357",
+    "precio_u": 260.16,
+    "costo_stock": 780.48,
+    "ubicacion": "E12- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "VALVULA PROTECTORA DE PRESION HALDEX 90555396",
+    "precio_u": 825.18,
+    "costo_stock": 825.18,
+    "ubicacion": "E12- A"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "VALVULAS REPARTIDORA HALDEX KN286",
+    "precio_u": 786.9,
+    "costo_stock": 0.0,
+    "ubicacion": "E12- A"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "VALVULA NIVELADORA HALDEX 90054007",
+    "precio_u": 1947.91,
+    "costo_stock": 5843.7300000000005,
+    "ubicacion": "E12- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "VALVULA DE RETENCION SEALCO P01500070",
+    "precio_u": 1244.71,
+    "costo_stock": 1244.71,
+    "ubicacion": "E12- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "VALVULAS SEALCO PARA EJE RETRACTIL 152000",
+    "precio_u": 2693.97,
+    "costo_stock": 5387.94,
+    "ubicacion": "E12- A"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "MATRACAS DIAMOND 278323",
+    "precio_u": 193.72,
+    "costo_stock": 1743.48,
+    "ubicacion": "E11- B"
+  },
+  {
+    "cantidad": 12,
+    "articulo": "EMPAQUE PARA FLECHA LATERAL",
+    "precio_u": 25.0,
+    "costo_stock": 300.0,
+    "ubicacion": "E12- B"
+  },
+  {
+    "cantidad": 20,
+    "articulo": "EMPAQUE PARA MAZA",
+    "precio_u": 10.0,
+    "costo_stock": 200.0,
+    "ubicacion": "E12- B"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "MATRACA AUTOAJUSTABLE 3275-F-1150-N",
+    "precio_u": 1816.56,
+    "costo_stock": 0.0,
+    "ubicacion": "E12- B"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "ROTOCHAMBER DOBLE CAMARA",
+    "precio_u": 987.16,
+    "costo_stock": 8884.44,
+    "ubicacion": "E12-B Y D"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "MATRACA AUTOMATICA MERITOR 6\" 28 ESTRIAS",
+    "precio_u": 1012.0768,
+    "costo_stock": 0.0,
+    "ubicacion": "E12- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "MATRACAS BENDIX 288282",
+    "precio_u": 886.54,
+    "costo_stock": 2659.62,
+    "ubicacion": "E12- B"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "MATRACA AUTOAJUSTABLE  FINA 3498032",
+    "precio_u": 601.08,
+    "costo_stock": 3606.4800000000005,
+    "ubicacion": "E12- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BALERO PILOTO TRP CPB63062RS2HT",
+    "precio_u": 552.14,
+    "costo_stock": 1104.28,
+    "ubicacion": "E12- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "DISCO FRENADOR EATON 127760",
+    "precio_u": 719.32,
+    "costo_stock": 719.32,
+    "ubicacion": "E12- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "MANGUERA PARA ENGRASADO DE COLLARIN 586529C1",
+    "precio_u": 513.0,
+    "costo_stock": 1026.0,
+    "ubicacion": "E12- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA ZAPATA",
+    "precio_u": 42.0,
+    "costo_stock": 84.0,
+    "ubicacion": "E12- B"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "BALATAS AMERICAN 4707D",
+    "precio_u": 820.63,
+    "costo_stock": 5744.41,
+    "ubicacion": "E12- C"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BALATAS AMPRO BSK4707Q",
+    "precio_u": 1254.0,
+    "costo_stock": 5016.0,
+    "ubicacion": "E12- C"
+  },
+  {
+    "cantidad": 16,
+    "articulo": "EMPAQUE PARA TAPA 4195 STEMCO",
+    "precio_u": 33.176,
+    "costo_stock": 530.816,
+    "ubicacion": "E12- C"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "MATRACA PARA BANDA KENNEDY 1820SKM",
+    "precio_u": 657.72,
+    "costo_stock": 3288.6000000000004,
+    "ubicacion": "E12- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "ROTOCHAMBER T24",
+    "precio_u": 1115.1312,
+    "costo_stock": 2230.2624,
+    "ubicacion": "E12-D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "UNIDAD PRINCIPAL IZQUIERDA CASCADIA CLASICO",
+    "precio_u": 4789.4,
+    "costo_stock": 9578.8,
+    "ubicacion": "E13- A ↑"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "CONECTOR SENSOR DE ANTICONGELANTE",
+    "precio_u": 156.6,
+    "costo_stock": 156.6,
+    "ubicacion": "E13- A"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "SENSOR DE NIVEL ANTICONGELANTE S-22123",
+    "precio_u": 765.6,
+    "costo_stock": 2296.8,
+    "ubicacion": "E13- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "MARCHA MOTOR DD15 2812411",
+    "precio_u": 6578.0,
+    "costo_stock": 6578.0,
+    "ubicacion": "E13- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "ALTERNADOR MOTOR DD15 0164900",
+    "precio_u": 6644.92,
+    "costo_stock": 6644.92,
+    "ubicacion": "E13- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "PEDAL ACELERADOR A01-33820-001",
+    "precio_u": 3459.27,
+    "costo_stock": 3459.27,
+    "ubicacion": "E13- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "INTERRUPTOR 5 PINES CB12650",
+    "precio_u": 312.38,
+    "costo_stock": 312.38,
+    "ubicacion": "E13- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "LAMPARA PARA  ABS 10212Y",
+    "precio_u": 297.9,
+    "costo_stock": 297.9,
+    "ubicacion": "E13- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "LUZ DE PLACA 2692400",
+    "precio_u": 582.98,
+    "costo_stock": 1748.94,
+    "ubicacion": "E13- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BASE PARA LAMPARA DE ABS 10414",
+    "precio_u": 113.8,
+    "costo_stock": 113.8,
+    "ubicacion": "E13- B"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "CHIRRION PURGADOR",
+    "precio_u": 289.0,
+    "costo_stock": 2890.0,
+    "ubicacion": "E13- B"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "FOCO INCANDECEBTE 3157 AMBAR 1944000",
+    "precio_u": 115.8,
+    "costo_stock": 810.6,
+    "ubicacion": "E13- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "FOCO MINI PELLISCO 158 TRANSPARENTE",
+    "precio_u": 4.65,
+    "costo_stock": 18.6,
+    "ubicacion": "E13- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "MARCADOR DE TEMPERATURA DE AGUA K152-150",
+    "precio_u": 378.94,
+    "costo_stock": 378.94,
+    "ubicacion": "E13- B"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "VALVULA PILOTO DE 3 VIAS HALDEX 90554615",
+    "precio_u": 920.3836,
+    "costo_stock": 0.0,
+    "ubicacion": "E13- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "MODULO PNDB A66-03714-009",
+    "precio_u": 7684.4,
+    "costo_stock": 7684.4,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "GRASA DIELECTRICA",
+    "precio_u": 242.44,
+    "costo_stock": 727.3199999999999,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "LACA PROTECTORA DE CONTACT SL",
+    "precio_u": 397.47,
+    "costo_stock": 1589.88,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "LIMPIADOR DE CONTACTO OL",
+    "precio_u": 362.4,
+    "costo_stock": 1449.6,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "VALVULA DE BOLA O LLAVE ESFERICA LE-08-CNX",
+    "precio_u": 73.404,
+    "costo_stock": 293.616,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "SENSOR TANQUE DE AGUA 06-62384-002",
+    "precio_u": 2034.35,
+    "costo_stock": 0.0,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "TAPA PLASTICA DE MASA C/TAPON",
+    "precio_u": 90.4452,
+    "costo_stock": 814.0068,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "SENSOR DE TEMPERATURA 01-WH112702",
+    "precio_u": 350.08,
+    "costo_stock": 350.08,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "IMAN CERRADURA 22-68677-000",
+    "precio_u": 180.14,
+    "costo_stock": 0.0,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "PLACA DE RETENCION      22-68678-000",
+    "precio_u": 258.73,
+    "costo_stock": 0.0,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "SENSOR DE REVERSA POLLAK 2467104",
+    "precio_u": 290.0,
+    "costo_stock": 1160.0,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "INTERRUPTO DE REVERSA 2 TERMINALES    0809800",
+    "precio_u": 361.25,
+    "costo_stock": 361.25,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FILTRO DE GASOLINA 8125",
+    "precio_u": 1434.5609,
+    "costo_stock": 1434.5609,
+    "ubicacion": "E13- C"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "CAPUCHONES",
+    "precio_u": 850.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E13- D"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "VALVULA DE SCAPE       BW289714N",
+    "precio_u": 863.2024,
+    "costo_stock": 0.0,
+    "ubicacion": "E13- D"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "VALVULA DE ESCAPE RAPIDA     WAB4735000080",
+    "precio_u": 890.84,
+    "costo_stock": 0.0,
+    "ubicacion": "E13- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "KIT DE BUJE  TRIFUNCIONAL  INCOMPLETO",
+    "precio_u": 1025.0,
+    "costo_stock": 1025.0,
+    "ubicacion": "E13- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "TAPA PARA VOLANTE KW PC107KW",
+    "precio_u": 725.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E13- E"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "BASE PARA DEFENSA DE CASCADIA 2127302000",
+    "precio_u": 1378.04,
+    "costo_stock": 4134.12,
+    "ubicacion": "E13- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "SOPORTE SUPERIOR TRASERO A17-20868-000",
+    "precio_u": 1636.67,
+    "costo_stock": 0.0,
+    "ubicacion": "E13- E"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "MATRACA AUTOAJUSTABLE 3498030",
+    "precio_u": 597.09,
+    "costo_stock": 2985.4500000000003,
+    "ubicacion": "E13- D"
+  },
+  {
+    "cantidad": 13,
+    "articulo": "GANCHOS PARA COFRE  PBC-1009",
+    "precio_u": 189.0,
+    "costo_stock": 2457.0,
+    "ubicacion": "E13- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "CERRADURA P GAVETA",
+    "precio_u": 66.9,
+    "costo_stock": 133.8,
+    "ubicacion": "E13- D"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "KIT ABS INCOMPLETA  BENDIX",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E13- E"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "UNIDAD PRINCIPAL DERECHA CASCADIA CLASICO",
+    "precio_u": 4789.4,
+    "costo_stock": 14368.199999999999,
+    "ubicacion": "E14- A ↑"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "KIT DE MANGUERA ROJO/AZUL COMPLETO TRP PE18000",
+    "precio_u": 3017.24,
+    "costo_stock": 6034.48,
+    "ubicacion": "E14- A ↑"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "TAPON PARA DIESEL",
+    "precio_u": 1416.53,
+    "costo_stock": 2833.06,
+    "ubicacion": "E14- A"
+  },
+  {
+    "cantidad": 12,
+    "articulo": "MANGUERAS AUTOINFLADO HENDRIKSON US290042",
+    "precio_u": 350.0,
+    "costo_stock": 4200.0,
+    "ubicacion": "E14- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "TERMINAL HEMBRA PARA CABLE DE 7 HILOS PHILIPS",
+    "precio_u": 504.6,
+    "costo_stock": 504.6,
+    "ubicacion": "E14- B"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "MANITA VALVULA ROJA",
+    "precio_u": 538.95,
+    "costo_stock": 3233.7000000000003,
+    "ubicacion": "E14- B"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "MANITA VALVULA AZUL",
+    "precio_u": 538.95,
+    "costo_stock": 4850.55,
+    "ubicacion": "E14- B"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "VALVULA DE RETENCION DE AIRE",
+    "precio_u": 185.12,
+    "costo_stock": 1110.72,
+    "ubicacion": "E14- B"
+  },
+  {
+    "cantidad": 270,
+    "articulo": "EMPAQUE NEGRO PARA MANITA",
+    "precio_u": 9.0,
+    "costo_stock": 2430.0,
+    "ubicacion": "E14- B"
+  },
+  {
+    "cantidad": 300,
+    "articulo": "EMPAQUE ROJO DE PARA MANITA",
+    "precio_u": 9.0,
+    "costo_stock": 2700.0,
+    "ubicacion": "E14- B"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "MIRILLA PARA TAPA DE MAZA TRASERA",
+    "precio_u": 250.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E14- C"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "KIT DE MANGUERAS DE AIRE ROJA Y AZUL",
+    "precio_u": 777.27,
+    "costo_stock": 5440.889999999999,
+    "ubicacion": "E14- C"
+  },
+  {
+    "cantidad": 17,
+    "articulo": "TAPON ROJO PARA TAPA DE MAZA RACN1425",
+    "precio_u": 35.0,
+    "costo_stock": 595.0,
+    "ubicacion": "E14- D"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "BUJE PARA BARRA DE GAVILAN RC8620",
+    "precio_u": 220.0,
+    "costo_stock": 2200.0,
+    "ubicacion": "E14- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "ELEVADOR PARA PUERTA PARA KENWORTH",
+    "precio_u": 1900.0,
+    "costo_stock": 1900.0,
+    "ubicacion": "E14- E"
+  },
+  {
+    "cantidad": 15,
+    "articulo": "MIRILLA PARA TAPA DE MAZA TRASERA 4009-4195",
+    "precio_u": 191.56,
+    "costo_stock": 2873.4,
+    "ubicacion": "E14- E"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "UNIDAD PRINCIPAL NEW CASCADIA DERECHA",
+    "precio_u": 2643.08,
+    "costo_stock": 2643.08,
+    "ubicacion": "E15- A ↑"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "UNIDAD PRINCIPAL NEW CASCADIA IZQUIERDA",
+    "precio_u": 2643.08,
+    "costo_stock": 2643.08,
+    "ubicacion": "E15- A ↑"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "RESORTE PARA KIT DE MANGUERAS PHILLIPS 17-148",
+    "precio_u": 590.0,
+    "costo_stock": 590.0,
+    "ubicacion": "E15- A ↑"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "TRAMPAS PARA TANQUE DE DIESEL FTA-225-7",
+    "precio_u": 930.0,
+    "costo_stock": 3720.0,
+    "ubicacion": "E15- A"
+  },
+  {
+    "cantidad": 12,
+    "articulo": "TRAMPAS PARA TANQUE DE DIESEL",
+    "precio_u": 846.98,
+    "costo_stock": 10163.76,
+    "ubicacion": "E15- A"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "GATOS HIDRAULICOS MIKEL`S",
+    "precio_u": 2088.0,
+    "costo_stock": 10440.0,
+    "ubicacion": "E15- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "CUBRE PALANCAS 1858501",
+    "precio_u": 2005.77,
+    "costo_stock": 2005.77,
+    "ubicacion": "E15- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "KIT DE MANGUERA AMARILLA",
+    "precio_u": 2360.09,
+    "costo_stock": 2360.09,
+    "ubicacion": "E15- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "LUNA PARA ESPEJO ELECTRICO PARA KW T600",
+    "precio_u": 789.0,
+    "costo_stock": 2367.0,
+    "ubicacion": "E15- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "ESPEJOS CONCAVOS PARA CASCADIA CLASICO 15358",
+    "precio_u": 980.0,
+    "costo_stock": 3920.0,
+    "ubicacion": "E15- C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "ESPEJOS CONVEXOS",
+    "precio_u": 270.28,
+    "costo_stock": 540.56,
+    "ubicacion": "E15- C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "LUNA PARA ESPEJO CASCADIA CLASICO 15359",
+    "precio_u": 290.0,
+    "costo_stock": 580.0,
+    "ubicacion": "E15- C"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "CONCHA PARA ESPEJO DERECHA CASCADIA CLASICO",
+    "precio_u": 580.0,
+    "costo_stock": 3480.0,
+    "ubicacion": "E15- D"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "CONCHA PARA ESPEJO IZQUIERDA CASCADIA CLASICO",
+    "precio_u": 580.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E15- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "KIT ABS  BENDIX       970748",
+    "precio_u": 8207.92,
+    "costo_stock": 16415.84,
+    "ubicacion": "E15- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FARO NEBLINERO DERECHO PARA NEW CASCADIA",
+    "precio_u": 1400.0,
+    "costo_stock": 1400.0,
+    "ubicacion": "E16- A ↑"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FARO NEBLINERO IZQUIERDO PARA NEW CASCADIA 18419",
+    "precio_u": 1400.0,
+    "costo_stock": 1400.0,
+    "ubicacion": "E16- A ↑"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "FARO NEBLINERO DERECHO PARA CASCADIA CLASICO 1808519",
+    "precio_u": 1368.8,
+    "costo_stock": 2737.6,
+    "ubicacion": "E16- A ↑"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FARO NEBLINERO IZQUIERDO PARA CASCADIA CLASICO 1808520",
+    "precio_u": 1368.8,
+    "costo_stock": 1368.8,
+    "ubicacion": "E16- A ↑"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "FARO REVERSERO 1799953",
+    "precio_u": 358.44,
+    "costo_stock": 358.44,
+    "ubicacion": "E16- A ↑"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "PLAFON LED BLANCO 2975236",
+    "precio_u": 191.4,
+    "costo_stock": 382.8,
+    "ubicacion": "E16- A"
+  },
+  {
+    "cantidad": 16,
+    "articulo": "PLAFON MICA ROJA  2979301",
+    "precio_u": 176.32,
+    "costo_stock": 2821.12,
+    "ubicacion": "E16- A"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "LUZ DE CORTESIA LED PLACA SOPORTE 2692003",
+    "precio_u": 173.198,
+    "costo_stock": 519.594,
+    "ubicacion": "E16- A"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "PLAFON LED MICA TRANSPARENTE 1780026",
+    "precio_u": 216.4096,
+    "costo_stock": 2164.096,
+    "ubicacion": "E16- A"
+  },
+  {
+    "cantidad": 16,
+    "articulo": "PLAFON MICA AMARILLA 2979300",
+    "precio_u": 197.2,
+    "costo_stock": 3155.2,
+    "ubicacion": "E16- A"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "PLAFON SELLADO BLANCO 2976200",
+    "precio_u": 87.0,
+    "costo_stock": 783.0,
+    "ubicacion": "E16- A"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "PLAFON LED ROJO TRASERO 2975202",
+    "precio_u": 320.8212,
+    "costo_stock": 2245.7484,
+    "ubicacion": "E16- B"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "PLAFON LED ROJO TRASERO 1780028",
+    "precio_u": 187.72,
+    "costo_stock": 0.0,
+    "ubicacion": "E16- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "PLAFON LED AMBAR 2973821",
+    "precio_u": 305.19,
+    "costo_stock": 1220.76,
+    "ubicacion": "E16- B"
+  },
+  {
+    "cantidad": 14,
+    "articulo": "PLAFON LED ROJO LATERAL 2973818",
+    "precio_u": 336.4,
+    "costo_stock": 4709.599999999999,
+    "ubicacion": "E16- B"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "CONECTOR MACHO PARA CABLE DE 7 HILOS 1450010423",
+    "precio_u": 423.47,
+    "costo_stock": 2964.29,
+    "ubicacion": "E16- C"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "CABLE DE 7 HILOS 0925101",
+    "precio_u": 1368.8,
+    "costo_stock": 4106.4,
+    "ubicacion": "E16- C"
+  },
+  {
+    "cantidad": 16,
+    "articulo": "LUZ REFLEJANTE 3\" 2673503",
+    "precio_u": 27.0,
+    "costo_stock": 432.0,
+    "ubicacion": "E16- D"
+  },
+  {
+    "cantidad": 17,
+    "articulo": "REFLECTORES AMBAR ATORNILLABLE 2673502",
+    "precio_u": 24.23,
+    "costo_stock": 411.91,
+    "ubicacion": "E16- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "LUZ H9004",
+    "precio_u": 374.45,
+    "costo_stock": 374.45,
+    "ubicacion": "E16- D"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "ALARMA DE REVERSA 12V    0018701",
+    "precio_u": 249.4,
+    "costo_stock": 2244.6,
+    "ubicacion": "E16- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "TORRETAS 4244905",
+    "precio_u": 1263.24,
+    "costo_stock": 1263.24,
+    "ubicacion": "E16- D"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "MOTOR PARA ESPEJO 153641",
+    "precio_u": 872.32,
+    "costo_stock": 2616.96,
+    "ubicacion": "E16- D"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "CONECTOR HEMBRA PARA CABLE DE 7 HILOS 1448000",
+    "precio_u": 388.6,
+    "costo_stock": 1165.8000000000002,
+    "ubicacion": "E16- D"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "BATERIAS LTH  0011354376",
+    "precio_u": 2676.585,
+    "costo_stock": 0.0,
+    "ubicacion": "E16- E"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "LUZ  DIRECCIONAL BICOLOR  ROJA     2631700",
+    "precio_u": 118.45,
+    "costo_stock": 0.0,
+    "ubicacion": "E16- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BOLSA PARA SUSPENSION TRACTOZONE CO-8050",
+    "precio_u": 1624.92,
+    "costo_stock": 6499.68,
+    "ubicacion": "E17- A  ↑"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "BOLSA PARA SUSPENSION TRACTOZONE FM-9522",
+    "precio_u": 1442.5,
+    "costo_stock": 4327.5,
+    "ubicacion": "E17- A  ↑"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "BOLSA PARA SUSPENSION TRACTOZONE FM-9781",
+    "precio_u": 1162.59,
+    "costo_stock": 9300.72,
+    "ubicacion": "E17- A  ↑"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "BOLSA PARA SUSPENSIÓN HENDRIKSON S-20901-48",
+    "precio_u": 4285.4576,
+    "costo_stock": 21427.288,
+    "ubicacion": "E17- A  ↑"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BOLSA PARA SUSPENSION HENDRIKSON C-23721",
+    "precio_u": 4146.1416,
+    "costo_stock": 16584.5664,
+    "ubicacion": "E17- A  ↑"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "BOLSA PARA SUSPENSION GOODYEAR 1R13-118",
+    "precio_u": 2879.98,
+    "costo_stock": 0.0,
+    "ubicacion": "E17- A  ↑"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BOLSA PARA SUSPENSION GOODYEAR 1R14-171",
+    "precio_u": 2079.068,
+    "costo_stock": 2079.068,
+    "ubicacion": "E17- A  ↑"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "BOLSA PARA SUSPENSION GOODYEAR 1R12-375",
+    "precio_u": 2860.7,
+    "costo_stock": 8582.099999999999,
+    "ubicacion": "E17- A  ↑"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BOLSA PARA SUPENSION TRACTOZONE CO-9923",
+    "precio_u": 2665.39,
+    "costo_stock": 2665.39,
+    "ubicacion": "E17- A"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BOLSA PARA SUSPENSION TRACTOZONE CO-7897",
+    "precio_u": 2668.3248,
+    "costo_stock": 10673.2992,
+    "ubicacion": "E17- A"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BOLSA PARA SUSPENSION GOODYEAR 2B12-309 00",
+    "precio_u": 2264.6,
+    "costo_stock": 9058.4,
+    "ubicacion": "E17- A"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BOLSA PARA SUSPENSION GOODYEAR 2B14-359 00",
+    "precio_u": 2559.2412,
+    "costo_stock": 5118.4824,
+    "ubicacion": "E17- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BOLSA PARA SUSPENSION GOODYEAR 1R12-603",
+    "precio_u": 2182.3312,
+    "costo_stock": 2182.3312,
+    "ubicacion": "E17- A"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "BOLSA PARA SUSPENSION GOODYEAR 1R12-403",
+    "precio_u": 2802.41,
+    "costo_stock": 22419.28,
+    "ubicacion": "E17- A"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "BOLSA PARA SUSPENSION GOODYEAR 1R12-375",
+    "precio_u": 2860.7,
+    "costo_stock": 8582.099999999999,
+    "ubicacion": "E17- A"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "BOLSA PARA SUSPENSION GOODYEAR 1R12-615",
+    "precio_u": 2241.1664,
+    "costo_stock": 6723.4992,
+    "ubicacion": "E17- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BOLSA PARA SUSPENSION TRP K303-15",
+    "precio_u": 3048.48,
+    "costo_stock": 3048.48,
+    "ubicacion": "E17- B"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "BOLSA PARA SUSPENSION HENDRIKSON S-20901-36",
+    "precio_u": 4285.4576,
+    "costo_stock": 0.0,
+    "ubicacion": "E17- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BOLSA PARA SUSPENSION TRP AS95410",
+    "precio_u": 1711.4892,
+    "costo_stock": 1711.4892,
+    "ubicacion": "E17- B"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "BOLSA DE AIRE NEWAY 1R-64278",
+    "precio_u": 2333.7344,
+    "costo_stock": 0.0,
+    "ubicacion": "E17- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BOLSA PARA CABINA CONTINENTAL 69624",
+    "precio_u": 1180.0,
+    "costo_stock": 2360.0,
+    "ubicacion": "E17- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "JUEGO DE LODERA METALICA",
+    "precio_u": 3816.0,
+    "costo_stock": 11448.0,
+    "ubicacion": "E17- B"
+  },
+  {
+    "cantidad": 101,
+    "articulo": "LODERA LOGO NT",
+    "precio_u": 516.2,
+    "costo_stock": 52136.200000000004,
+    "ubicacion": "E17- B"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "TAPETES FREIGHTLINER",
+    "precio_u": 686.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E17- C"
+  },
+  {
+    "cantidad": 48,
+    "articulo": "LODERA NARANJA DOBLE SEMIRREMOLQUE",
+    "precio_u": 516.2,
+    "costo_stock": 24777.600000000002,
+    "ubicacion": "E17- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "LODERA KENWORTH",
+    "precio_u": 1314.9,
+    "costo_stock": 2629.8,
+    "ubicacion": "E17- C"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "LODERA FREIGHTLINER",
+    "precio_u": 686.0,
+    "costo_stock": 2744.0,
+    "ubicacion": "E17- C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "GALON DE ANTICONGELANTE FLEETGUARD",
+    "precio_u": 1051.65,
+    "costo_stock": 2103.3,
+    "ubicacion": "E17- C"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "ANTICONGELANTE CONCENTRADO ROJO 5LTS",
+    "precio_u": 399.2024,
+    "costo_stock": 1996.0120000000002,
+    "ubicacion": "E17- C"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "CEPILLO CON BASTON PARA LAVADO",
+    "precio_u": 95.0,
+    "costo_stock": 570.0,
+    "ubicacion": "E17- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "GALON DE ACIDO",
+    "precio_u": 659.0,
+    "costo_stock": 659.0,
+    "ubicacion": "E17- C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BOTE DE PASTA PARA PULIR",
+    "precio_u": 100.0,
+    "costo_stock": 200.0,
+    "ubicacion": "E18- A"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "VAKU LIGHT WHURT",
+    "precio_u": 189.7,
+    "costo_stock": 948.5,
+    "ubicacion": "E18- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "VAKU PLASTIC WHURT",
+    "precio_u": 120.5,
+    "costo_stock": 120.5,
+    "ubicacion": "E18- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "KITTY HAIR",
+    "precio_u": 814.0,
+    "costo_stock": 814.0,
+    "ubicacion": "E18- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "STEEL PUTTY",
+    "precio_u": 268.35,
+    "costo_stock": 268.35,
+    "ubicacion": "E18- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "ROLLO DE PAPEL PARA EMPAPELAR",
+    "precio_u": 616.83,
+    "costo_stock": 616.83,
+    "ubicacion": "E18- A"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "BUJE PARA TENSOR PARBO PBJ-10119 P",
+    "precio_u": 349.22,
+    "costo_stock": 2793.76,
+    "ubicacion": "E18- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BUJE PARA BARRA ESTABILIZADORA GAFF 124-3",
+    "precio_u": 280.31,
+    "costo_stock": 1121.24,
+    "ubicacion": "E18- B"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "TAPON PARA MAZA HUB SEAL",
+    "precio_u": 559.2,
+    "costo_stock": 3914.4000000000005,
+    "ubicacion": "E18- B"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "SOPORTE PARA RADIADOR GAFF 11548",
+    "precio_u": 184.25,
+    "costo_stock": 1842.5,
+    "ubicacion": "E18- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "SOPORTE DELANTERO PARA MOTOR GENERICO",
+    "precio_u": 890.0,
+    "costo_stock": 3560.0,
+    "ubicacion": "E18- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "BUJE PARA BARRA ESTABILIZADORA GAFF 124-20",
+    "precio_u": 195.55,
+    "costo_stock": 586.6500000000001,
+    "ubicacion": "E18- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BUJE PARA TENSOR PARBO 10124",
+    "precio_u": 241.4,
+    "costo_stock": 965.6,
+    "ubicacion": "E18- B"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "BUJE PARA SOPORTE DE RADIADOR DE KENWORTH",
+    "precio_u": 110.0,
+    "costo_stock": 660.0,
+    "ubicacion": "E18- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BUJE PARA AMORTIGUADOR GAFF 1301",
+    "precio_u": 209.5,
+    "costo_stock": 838.0,
+    "ubicacion": "E18- B"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "BUJE PARA AMORTIGUADOR GAFF 30507",
+    "precio_u": 195.35,
+    "costo_stock": 1172.1,
+    "ubicacion": "E18- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "BUJE PARA AMORTIGUADOR GAFF 137-1",
+    "precio_u": 235.9,
+    "costo_stock": 707.7,
+    "ubicacion": "E18- B"
+  },
+  {
+    "cantidad": 17,
+    "articulo": "SOPORTE PARA RADIADOR GAFF 261",
+    "precio_u": 189.0,
+    "costo_stock": 3213.0,
+    "ubicacion": "E18- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "SOPORTE PARA CABINA GAFF 11527",
+    "precio_u": 580.0,
+    "costo_stock": 1160.0,
+    "ubicacion": "E18- C"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "BUJES PARA BISAGRA DE COFRE DIFERENTES MEDIDAS",
+    "precio_u": 360.0,
+    "costo_stock": 2880.0,
+    "ubicacion": "E18- C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA BALANCIN GAFF 121-1",
+    "precio_u": 579.0,
+    "costo_stock": 1158.0,
+    "ubicacion": "E18- C"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "ZAPATILLA PARA SUSPENSION 56929F",
+    "precio_u": 336.0,
+    "costo_stock": 1344.0,
+    "ubicacion": "E18- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "SOPORTE PARA RADIADOR GAFF 11522",
+    "precio_u": 323.0,
+    "costo_stock": 323.0,
+    "ubicacion": "E18- C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA BARRA DE TORSION  GAFF 11519",
+    "precio_u": 320.0,
+    "costo_stock": 640.0,
+    "ubicacion": "E18- C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA AMORTIGUADOR  GAFF 11550",
+    "precio_u": 237.0,
+    "costo_stock": 474.0,
+    "ubicacion": "E18- C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA TENSOR PARBO 101191",
+    "precio_u": 241.0,
+    "costo_stock": 482.0,
+    "ubicacion": "E18- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "SOPORTE PARA MOTOR GAFF 136-1",
+    "precio_u": 381.23,
+    "costo_stock": 381.23,
+    "ubicacion": "E18- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BUJE PARA SUSPENSION THERCO 1240114",
+    "precio_u": 277.16,
+    "costo_stock": 277.16,
+    "ubicacion": "E18- C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA BARRA DE TORSION  GAFF 11519",
+    "precio_u": 340.2,
+    "costo_stock": 680.4,
+    "ubicacion": "E18- C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BUJE PARA QUINTA RUEDA",
+    "precio_u": 187.8,
+    "costo_stock": 187.8,
+    "ubicacion": "E18- C"
+  },
+  {
+    "cantidad": 19,
+    "articulo": "TOPE PARA REMOLQUE UTILITY",
+    "precio_u": 152.35,
+    "costo_stock": 2894.65,
+    "ubicacion": "E18- D"
+  },
+  {
+    "cantidad": 13,
+    "articulo": "TOPE PARA REMOLQUE GENERICO  PBJ-1060",
+    "precio_u": 199.71,
+    "costo_stock": 2596.23,
+    "ubicacion": "E18- D"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "BUJE PARA MUELLE PBJ-01674P",
+    "precio_u": 508.86,
+    "costo_stock": 3053.16,
+    "ubicacion": "E18- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA MUELLE GENERICO PBJ-01674",
+    "precio_u": 431.0,
+    "costo_stock": 862.0,
+    "ubicacion": "E18- D"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "GRANADA PARA TIRANTE DE SUSPENSION",
+    "precio_u": 459.0,
+    "costo_stock": 1377.0,
+    "ubicacion": "E18- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BASE PARA PINO DE COFRE GAFF",
+    "precio_u": 283.35,
+    "costo_stock": 283.35,
+    "ubicacion": "E18- E"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA BARRA DE TORSION    200-8849",
+    "precio_u": 551.8,
+    "costo_stock": 1103.6,
+    "ubicacion": "E18- E"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "CINTA DE AISLAR NEGRA 1394000",
+    "precio_u": 20.99,
+    "costo_stock": 104.94999999999999,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 45,
+    "articulo": "CINTILLOS NEGROS WURTH 005021810",
+    "precio_u": 1.26,
+    "costo_stock": 56.7,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 60,
+    "articulo": "ABRAZADERA DE NYLON BLANCA 2.5MM X 10CM   100025",
+    "precio_u": 0.232,
+    "costo_stock": 13.92,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 80,
+    "articulo": "ABRAZADERA DE NYLON NEGRA 2.5MM X 10CM  100125",
+    "precio_u": 0.23,
+    "costo_stock": 18.400000000000002,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 100,
+    "articulo": "ABRAZADERA DE NYLON BLANCA 3.6MM X 14CM 140036",
+    "precio_u": 0.348,
+    "costo_stock": 34.8,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 73,
+    "articulo": "ABRAZADERA DE NYLON NEGRA 3.6MM X 14CM   140136",
+    "precio_u": 0.35,
+    "costo_stock": 25.549999999999997,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 100,
+    "articulo": "ABRAZADERA DE NYLON BLANCA 3.5MM X 20CM 200035",
+    "precio_u": 0.464,
+    "costo_stock": 46.400000000000006,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 100,
+    "articulo": "ABRAZADERA DE NYLON NEGRA 3.5MM X 20CM 200135",
+    "precio_u": 0.46,
+    "costo_stock": 46.0,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 100,
+    "articulo": "ABRAZADERA DE NYLON BLANCA 4.8MM X 28CM 280048",
+    "precio_u": 0.8352,
+    "costo_stock": 83.52000000000001,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 80,
+    "articulo": "ABRAZADERA DE NYLON NEGRA 4.8MM X 28CM   280148",
+    "precio_u": 2.088,
+    "costo_stock": 167.04000000000002,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 65,
+    "articulo": "ABRAZADERA DE NYLON NEGRA 4.8MM X 36CM   360148",
+    "precio_u": 1.02,
+    "costo_stock": 66.3,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 100,
+    "articulo": "ABRAZADERA DE NYLON NEGRA 7.8MM X 36CM   360178",
+    "precio_u": 2.09,
+    "costo_stock": 209.0,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 100,
+    "articulo": "ABRAZADERA DE NYLON NEGRA 4.8MM X 20CM   480020",
+    "precio_u": 0.5568,
+    "costo_stock": 55.67999999999999,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 100,
+    "articulo": "ABRAZADERA DE PLASTICO NEGRA 18\"   502182",
+    "precio_u": 14.0012,
+    "costo_stock": 1400.1200000000001,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 24,
+    "articulo": "SILICON NEUTRO NEGRO 85G 321185",
+    "precio_u": 40.078,
+    "costo_stock": 961.8720000000001,
+    "ubicacion": "E18- A"
+  },
+  {
+    "cantidad": 50,
+    "articulo": "ABRAZADERA DE PLASTICO NEGRO PARA EXTERIOR502251",
+    "precio_u": 17.2376,
+    "costo_stock": 861.88,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 50,
+    "articulo": "ABRAZADERA FIJACION EN TALADRO 502291",
+    "precio_u": 27.5152,
+    "costo_stock": 1375.76,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 50,
+    "articulo": "CLIP SUJETA CABLE AUTOADHERIBLE  502648",
+    "precio_u": 5.0344,
+    "costo_stock": 251.72,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "ESTUCHE ORING EN PULGADAS DE SILICON 9643",
+    "precio_u": 3524.6948,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- A ↑"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "DISCO DE CORTE 778 4\" 1/2",
+    "precio_u": 125.0,
+    "costo_stock": 1125.0,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 12,
+    "articulo": "DISCO DE DESBASTE 2004 4\" 1/2",
+    "precio_u": 165.0,
+    "costo_stock": 1980.0,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 15,
+    "articulo": "DISCO DE LIJA 2718 4\" 1/2",
+    "precio_u": 74.413,
+    "costo_stock": 1116.195,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "DISCO DE DESBASTE 561 7\"",
+    "precio_u": 54.99,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 14,
+    "articulo": "RESORTE DOBLE 8\" MEDIANO RK-179E",
+    "precio_u": 40.6,
+    "costo_stock": 568.4,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "RESORTE TIPO CAMARON RK-179BB",
+    "precio_u": 37.68,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "VAKU PRO II",
+    "precio_u": 267.58,
+    "costo_stock": 267.58,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 13,
+    "articulo": "LIJA NORTHON P120",
+    "precio_u": 15.0,
+    "costo_stock": 195.0,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 60,
+    "articulo": "LIJA 3M 80",
+    "precio_u": 16.03,
+    "costo_stock": 961.8000000000001,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "CAJA DE 1000 GRAPAS 13MM TRUPER",
+    "precio_u": 169.37,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "TIRA REFLEJANTE",
+    "precio_u": 2112.0,
+    "costo_stock": 2112.0,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 11,
+    "articulo": "PIZARRIN",
+    "precio_u": 14.02,
+    "costo_stock": 154.22,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "PLUMAS LIMPIAPARABRISAS VARIAS MEDIDAS",
+    "precio_u": 120.0,
+    "costo_stock": 720.0,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "PLUMA LIMPIAPARABRISAS BOSCH 24\"",
+    "precio_u": 172.84,
+    "costo_stock": 1728.4,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "CINTA GRIS USO RUDO",
+    "precio_u": 90.0,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- A"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "BUJE PARA BARRA ESTABILIZADORA GAFF 11719",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BUJE PARA BARRA ESTABILIZADORA GAFF 2002",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA BALANCIN GAFF",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BUJE PARA BARRA DE TORSION GAFF 15006",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA QUINTA RUEDA PARBO PBR52",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-B"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "BUJE PARA SUSPENSION DE AIRE GAFF 11536",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-B"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "BUJE PARA BARRA DE TORCION GAFF 15010",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-B"
+  },
+  {
+    "cantidad": 12,
+    "articulo": "BUJE PARA BARRA DE TORCION GAFF 120",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA BALANCIN GAFF 14000",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "BUJE PARA BISAGRA DE COFRE GAFF 11544",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BUJE PARA AMORTIGUADOR GAFF 299-1",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "HULES PARA BAYONETA",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BUJE LATERAL PARA SUSPENSION GAFF 14533",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-C"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "SOPORTE PARA MOTOR 11539",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- B"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "SOPORTE PARA RADIADOR  11548",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- B"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "BUJE PARA BARRA DE TORCION  15010",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "BUJE PARA BARRA ESTABILIZADORA    11719",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- B"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BUJE PARA BARRA ESTABILIZADORA  2002",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- B"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "BUJE PARA BARRA DE TORSION (NEGRO)",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA BALANCIN (NEGRO) PBJ-116",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA BALANCIN (NARANJA) PBJ-128 P",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- B"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "BUJE PARA BARRA ESTABILIZADORA 124-20",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- B"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "BUJE PARA BARRA ESTABILIZADORA S/N",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- B"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA AMORTIGUADOR RK04",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-C"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "BUJE PARA AMORTIGUADOR 3188",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-C"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "BUJE LATERAL PARA SUSPENSION GAFF 14514",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-C"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "ESPACIADOR PARA PUERTA KW K036-277",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-C"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "BUJE PARA BALANCIN DE DOLLY GAFF 13004",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-C"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "BUJE PARA BARRA DE TORSION GAFF 13521",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19-C"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "BUJE CENTRAL PARA SUSPENSION PARBO PBJ-4478",
+    "precio_u": null,
+    "costo_stock": 0.0,
+    "ubicacion": "E19- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA SUSPENSION EJE DELANTERO A680-322-0150",
+    "precio_u": 1681.14,
+    "costo_stock": 3362.28,
+    "ubicacion": "E19- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "GUIA PARA COFRE GAFF 11177",
+    "precio_u": 372.21,
+    "costo_stock": 372.21,
+    "ubicacion": "E19- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "PINO PARA COFRE CON BASE KW",
+    "precio_u": 650.0,
+    "costo_stock": 1300.0,
+    "ubicacion": "E19- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "GRANADA PARA SUSPENSION GAFF 191",
+    "precio_u": 228.0,
+    "costo_stock": 456.0,
+    "ubicacion": "E19- D"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "GRANADA PARA SUSPENSION GAFF 13520",
+    "precio_u": 231.0,
+    "costo_stock": 231.0,
+    "ubicacion": "E19- D"
+  },
+  {
+    "cantidad": 6,
+    "articulo": "BUJE PARA MUELLE 1621919000",
+    "precio_u": 106.0,
+    "costo_stock": 636.0,
+    "ubicacion": "E19- D"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "BUJE SUSPENSION EJE TRASERO 16-2280-000",
+    "precio_u": 1197.2012,
+    "costo_stock": 10774.8108,
+    "ubicacion": "E19- E"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "GRANADA PARA SUSPENSION PARBO 1803 B",
+    "precio_u": 250.0,
+    "costo_stock": 500.0,
+    "ubicacion": "E19- D"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "BUJE PARA MUELLE 08849AC",
+    "precio_u": 132.0,
+    "costo_stock": 264.0,
+    "ubicacion": "E19- D"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "ALBARDON PARA SUSPENSIÓN GAFF 18601",
+    "precio_u": 180.0,
+    "costo_stock": 1440.0,
+    "ubicacion": "E19- E"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "LLANTA PARA DIABLITO INFLABLE",
+    "precio_u": 380.0,
+    "costo_stock": 760.0,
+    "ubicacion": "E19- E"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "LLANTA PARA DIABLITO SOLIDA",
+    "precio_u": 290.0,
+    "costo_stock": 1160.0,
+    "ubicacion": "E19- E"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "CARTER DE ACEITE DE MOTOR DD15 A4720102313",
+    "precio_u": 15567.2,
+    "costo_stock": 15567.2,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "TAPA DE PUNTERIAS MOTOR DD15 A4720104530",
+    "precio_u": 4350.0,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "SOPORTE PARA DEFENSA CASCADIA CLASICO A21-28565-001",
+    "precio_u": 2352.13,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "AMORTIGUADOR PARA COFRE CASCADIA CLASICO A17-21056-000",
+    "precio_u": 1442.214,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 95,
+    "articulo": "KIT MENOR DE ZAPATA EMBALATADA MERITOR 4707",
+    "precio_u": 519.9004,
+    "costo_stock": 49390.538,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 59,
+    "articulo": "KIT MENOR DE ZAPATA EMBALATADA MERITOR 4515",
+    "precio_u": 492.7564,
+    "costo_stock": 29072.6276,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "CAJON PARA HERRAMIENTA",
+    "precio_u": 5388.31,
+    "costo_stock": 5388.31,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 7,
+    "articulo": "RIN DE ALUMINIO 24.5",
+    "precio_u": 5200.0,
+    "costo_stock": 36400.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "TUMBA BURROS PARA CASCADIA",
+    "precio_u": 18000.0,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "LODERA PLASTICA NEGRA  R",
+    "precio_u": 1718.2,
+    "costo_stock": 6872.8,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "LODERA PLASTICA NEGRA  L",
+    "precio_u": 1718.2,
+    "costo_stock": 6872.8,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "DEFENSA PLASTICA CASCADIA 2018 CON FAROS",
+    "precio_u": 9394.26,
+    "costo_stock": 9394.26,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 12,
+    "articulo": "RIN DE FIERRO 24.5",
+    "precio_u": 1562.0,
+    "costo_stock": 18744.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "MOLDURA CENTRAL CROMADA PARA DEFENSA CASCADIA",
+    "precio_u": 3063.29,
+    "costo_stock": 12253.16,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "LATERAL INTERIOR DE DEFENSA CASCADIA IZQUIERDO",
+    "precio_u": 1259.76,
+    "costo_stock": 3779.2799999999997,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "LATERAL INTERIOR DE DEFENSA CASCADIA DERECHO",
+    "precio_u": 964.64,
+    "costo_stock": 2893.92,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "CENTRAL DE DEFENSA CASCADIA SIN CUBIERTA",
+    "precio_u": 1210.0625,
+    "costo_stock": 2420.125,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0.5,
+    "articulo": "DEFENSA COMPLETA CASCADIA CLASICO",
+    "precio_u": 6621.28,
+    "costo_stock": 3310.64,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 3,
+    "articulo": "CUBETA DE ACEITE CHEVRON DELO 80W-140",
+    "precio_u": 2267.0,
+    "costo_stock": 6801.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "CUBETA DE GRASA LITIO VALVOLINE",
+    "precio_u": 1780.0,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "CUBETA DE GRASA LITIO MOBIL",
+    "precio_u": 6459.0,
+    "costo_stock": 6459.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "GALON DE ADBLUE",
+    "precio_u": 17.6,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "LONAS PARA CARGA NUEVAS",
+    "precio_u": 6250.7,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "PRENSA TRP CL 108825-82",
+    "precio_u": 12736.8,
+    "costo_stock": 12736.8,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "PAPEL HIGIENICO SLIP  14111704",
+    "precio_u": 43.8,
+    "costo_stock": 175.2,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "MARCHA AUTOMOTRIZ DELCO",
+    "precio_u": 6728.0,
+    "costo_stock": 6728.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "CASCO DE USO INDUSTRIAL",
+    "precio_u": 754.0,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "LENTES PREVENTIVOS PARA OPERACIONES",
+    "precio_u": 727.32,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "CHALECOS REFLEJANTES VERDES",
+    "precio_u": 68.02,
+    "costo_stock": 0.0,
+    "ubicacion": "OFICINA TRAFICO"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "CODO ALUMINIZADO 5\" EE5901818R5-IA",
+    "precio_u": 1102.0,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "PAR DE LODERAS C/ TUBO 24*25.5  ACERO INOX",
+    "precio_u": 5044.19,
+    "costo_stock": 5044.19,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "CARRETE DE LAZO PARA AMARRE",
+    "precio_u": 1943.07,
+    "costo_stock": 1943.07,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "ROLLO DE HULE NEGRO",
+    "precio_u": 3259.16,
+    "costo_stock": 3259.16,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "RADIADOR P/ CASCADIA",
+    "precio_u": 19140.0,
+    "costo_stock": 19140.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "RADIADOR P/ CASCADIA (REPARADO)",
+    "precio_u": 4640.0,
+    "costo_stock": 4640.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "EJES AMPRO 7132",
+    "precio_u": 19718.29,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "EJE SENCILLO FLEET MASTER HR-CE-1968",
+    "precio_u": 8616.0,
+    "costo_stock": 17232.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "EJE COMPLETO AMPRO 77.5",
+    "precio_u": 20740.0,
+    "costo_stock": 82960.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 5,
+    "articulo": "EJE SENCILLO AMPRO 16493",
+    "precio_u": 14500.0,
+    "costo_stock": 72500.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "KIT DE SUSPENSION COMPLETA AMPRO300TB15-PS",
+    "precio_u": 14326.0,
+    "costo_stock": 14326.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "MANGUERA ANTICONGELANTE 25174002",
+    "precio_u": 1619.8,
+    "costo_stock": 1619.8,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 14,
+    "articulo": "TAMBORES TRASEROS 16.5X7 TRP",
+    "precio_u": 1797.99,
+    "costo_stock": 25171.86,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "TRAPO INDUSTRIAL POR BOLSA",
+    "precio_u": 47.41,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "SKF GRASA AUTOMOTRIZ 16 KG 15121500",
+    "precio_u": 2516.61,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "MANGUERA P/ RADIADOR 05-21969-000",
+    "precio_u": 369.0,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "BOLSA DE JABON 9KG",
+    "precio_u": 220.0,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 1,
+    "articulo": "DEFENSA CROMADA PARA KENWORTH W900",
+    "precio_u": 6403.55,
+    "costo_stock": 6403.55,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 2,
+    "articulo": "FARO RECTANGULAR LED PARA DEFENSA KENWORTH W900",
+    "precio_u": 916.11,
+    "costo_stock": 1832.22,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "UNIDAD COMPLETA RECTANGULAR  KW LED DOBLE FARO L",
+    "precio_u": 4784.96,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "UNIDAD COMPLETA RECTANGULAR  KW LED DOBLE FARO R",
+    "precio_u": 4784.96,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "ZEPELIN PARA KW W900 AMBAR LED",
+    "precio_u": 431.19,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "LODERA BLANCA KENWORTH TRUCKS",
+    "precio_u": 260.97,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "PUNTA CURVA PARA ESCAPE 5\" CROMADA",
+    "precio_u": 2038.32,
+    "costo_stock": 0.0,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 12,
+    "articulo": "ELECTRA COAT",
+    "precio_u": 404.64,
+    "costo_stock": 4855.68,
+    "ubicacion": "EXTERIOR"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "COLCHON PARA CAMAROTE",
+    "precio_u": 1496.4,
+    "costo_stock": 0.0,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "LLANTA EPSILON VT-H24 11R 24.5 DIRECCIONAL/TODA POSICION",
+    "precio_u": 3181.92,
+    "costo_stock": 31819.2,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "LLANTA GOODRIDE CR989 11R 24.5 DIRECCIONAL/TODA POSICION",
+    "precio_u": 3314.5,
+    "costo_stock": 26516.0,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 4,
+    "articulo": "LLANTA AMULET AF508 11R 24.5 (TODA POSICION)",
+    "precio_u": 5805.99,
+    "costo_stock": 23223.96,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "LLANTA GOODRIDE CR983 11R 24.5 TRACCION",
+    "precio_u": 3478.17,
+    "costo_stock": 0.0,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "LLANTA SAILUN R22.5 S605 (TODA POSICION)",
+    "precio_u": 4300.0,
+    "costo_stock": 34400.0,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 10,
+    "articulo": "LLANTAS SUMITOMO 11R24.5 ST778 DIRECCIONAL",
+    "precio_u": 5227.36,
+    "costo_stock": 52273.6,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "LLANTA SOTERA 11R24.5 STM-1 TRACCION",
+    "precio_u": 3700.0,
+    "costo_stock": 0.0,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 8,
+    "articulo": "LLANTAS SUMITOMO 11R24.5 ST938 TRACCION",
+    "precio_u": 6271.91,
+    "costo_stock": 50175.28,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "LLANTAS GOLDEN CROWN 11R24.5 AS180 DIRECCIONAL",
+    "precio_u": 3188.7472,
+    "costo_stock": 0.0,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 0,
+    "articulo": "LLANTAS WANLI 11R 24.5 (DIRECCION)",
+    "precio_u": 3049.9996,
+    "costo_stock": 0.0,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 9,
+    "articulo": "TAMBORES DELANTEROS",
+    "precio_u": 1537.69,
+    "costo_stock": 13839.210000000001,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 12,
+    "articulo": "PATINES PARA PLATAFORMA ROCK WELL",
+    "precio_u": 7264.12,
+    "costo_stock": 87169.44,
+    "ubicacion": "OFICINA TALLER"
+  },
+  {
+    "cantidad": 1300,
+    "articulo": "ACEITE PARA MOTOR 15W 40 DELO 400 CHEVRON",
+    "precio_u": 115.75,
+    "costo_stock": 150475.0,
+    "ubicacion": "EXTERIOR/TALLER"
+  },
+  {
+    "cantidad": null,
+    "articulo": null,
+    "precio_u": null,
+    "costo_stock": null,
+    "ubicacion": "2282948.0589799997"
+  }
+]

@@ -1,0 +1,26 @@
+// Orders page base professionalization (layout + DataTable prep)
+.orders-page { display:grid; gap:20px; }
+.orders-toolbar { position:sticky; top:0; z-index:5; display:flex; gap:14px; align-items:center; background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:10px 14px; box-shadow:var(--shadow); }
+.orders-toolbar .spacer { flex:1; }
+.orders-toolbar .totals-badge { background:#0f172a; color:#fff; font-size:12px; padding:4px 10px; border-radius:999px; font-weight:600; display:inline-flex; gap:6px; align-items:center; }
+
+// Chip filter group reuse
+.orders-chips { display:flex; gap:6px; flex-wrap:wrap; }
+
+// Movement status colors already handled globally (.status.in / .status.out)
+
+// Recent tables & summary grid
+.orders-recent-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+@media (max-width:880px){ .orders-recent-grid { grid-template-columns:1fr; } }
+
+// Compact tables adjustments
+.orders-page .panel table { width:100%; }
+
+// Minimal form panel spacing
+.movement-form { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.movement-form select { min-width:220px; }
+.movement-form .actions { display:flex; gap:8px; margin-left:auto; }
+
+// DataTable overrides (if needed later for Orders)
+.datatable .status.in { font-size:11px; }
+.datatable .status.out { font-size:11px; }

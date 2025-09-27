@@ -1,0 +1,8 @@
+.toast-stack { position:fixed; bottom:16px; right:16px; display:flex; flex-direction:column; gap:10px; z-index:9999; max-width:360px; pointer-events:none; }
+.toast { pointer-events:auto; background:var(--surface); border:1px solid var(--border); padding:10px 14px; border-radius:12px; box-shadow:0 8px 22px -4px rgba(0,0,0,.25); display:flex; align-items:flex-start; gap:12px; font-size:13px; line-height:1.3; animation:toast-in .35s ease; }
+.toast-info { border-color:#2563eb; }
+.toast-success { border-color:#16a34a; }
+.toast-error { border-color:#dc2626; }
+.toast-close { background:transparent; border:0; cursor:pointer; color:var(--muted); font-size:16px; line-height:1; padding:0 4px; }
+.toast-close:hover { color:#111; }
+@keyframes toast-in { from { opacity:0; transform:translateY(6px);} to { opacity:1; transform:translateY(0);} }

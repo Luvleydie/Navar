@@ -1,0 +1,96 @@
+{
+  "connection": {
+    "uri": "mongodb://localhost:27017/navar_almacen",
+    "dbName": "navar_almacen",
+    "auth": { "enabled": false },
+    "driver": "mongoose"
+  },
+  "collections": [
+    {
+      "name": "users",
+      "schema": {
+        "name": "string",
+        "email": "string",
+        "passwordHash": "string",
+        "role": "string",
+        "avatar": "string",
+        "createdAt": "date",
+        "updatedAt": "date"
+      },
+      "indexes": [
+        { "name": "email_unique", "unique": true, "keys": { "email": 1 } }
+      ]
+    },
+    {
+      "name": "products",
+      "schema": {
+        "sku": "string",
+        "name": "string",
+        "brand": "string",
+        "category": "string",
+        "location": "string",
+        "minStock": "number",
+        "unit": "string",
+        "barcode": "string",
+        "attributes": "mixed",
+        "createdAt": "date",
+        "updatedAt": "date"
+      },
+      "indexes": [
+        { "name": "sku_text", "keys": { "sku": "text" } },
+        { "name": "name_text", "keys": { "name": "text" } }
+      ]
+    },
+    {
+      "name": "movements",
+      "schema": {
+        "type": "enum(IN|OUT|ADJUST)",
+        "product": "ObjectId(products)",
+        "quantity": "number",
+        "reference": "string",
+        "location": "string",
+        "user": "string",
+        "notes": "string",
+        "date": "date",
+        "createdAt": "date",
+        "updatedAt": "date"
+      },
+      "indexes": [
+        { "name": "type_idx", "keys": { "type": 1 } },
+        { "name": "product_idx", "keys": { "product": 1 } },
+        { "name": "date_idx", "keys": { "date": -1 } }
+      ]
+    }
+  ],
+  "api": {
+    "auth": [
+      "POST /api/auth/register",
+      "POST /api/auth/login",
+      "GET /api/auth/me",
+      "PUT /api/auth/me"
+    ],
+    "products": [
+      "GET /api/products?q=<search>",
+      "POST /api/products",
+      "GET /api/products/:id",
+      "PUT /api/products/:id",
+      "DELETE /api/products/:id"
+    ],
+    "inbound": [
+      "GET /api/inbound/receipts",
+      "POST /api/inbound/receipts",
+      "DELETE /api/inbound/receipts/:id"
+    ],
+    "outbound": [
+      "GET /api/outbound/dispatch",
+      "POST /api/outbound/dispatch",
+      "DELETE /api/outbound/dispatch/:id"
+    ],
+    "inventory": [
+      "GET /api/inventory/kpi",
+      "GET /api/inventory/stock",
+      "POST /api/inventory/adjust",
+      "DELETE /api/inventory/adjust/:id"
+    ]
+  }
+}
