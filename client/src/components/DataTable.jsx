@@ -13,6 +13,7 @@ import { ChevronUpIcon, ChevronDownIcon } from './icons/index.jsx';
  * - empty: empty state text
  * - rowKey: string | (row)=>string
  * - onRowClick: (row)=>void (optional)
+ * - rowClassName: (row)=>string (optional)
  */
 export default function DataTable({
   columns = [],
@@ -25,6 +26,7 @@ export default function DataTable({
   rowKey = '_id',
   onRowClick,
   skeletonRows = 6,
+  rowClassName,
 }) {
   function handleSort(col) {
     if (!col.sortable || !onSortChange) return;
@@ -38,23 +40,28 @@ export default function DataTable({
       <table className="datatable" role="table" aria-label="Tabla de datos">
         <thead>
           <tr>
-            {columns.map((col) => (
-              <th
-                key={col.key}
-                className={col.sortable ? 'sortable' : undefined}
-                style={col.width ? { width: col.width } : undefined}
-                onClick={() => handleSort(col)}
-              >
-                <span className="th-inner">
-                  {col.header}
-                  {col.sortable && sort === col.key && (
-                    <span className="sort-ind" aria-hidden="true">
-                      {dir === 'asc' ? <ChevronUpIcon size={12} aria-hidden="true"/> : <ChevronDownIcon size={12} aria-hidden="true"/>}
-                    </span>
-                  )}
-                </span>
-              </th>
-            ))}
+            {columns.map((col) => {
+              const headerClass = [col.className, col.sortable ? 'sortable' : ''].filter(Boolean).join(' ') || undefined;
+              return (
+                <th
+                  key={col.key}
+                  className={headerClass}
+                  style={col.width ? { width: col.width } : undefined}
+                  onClick={() => handleSort(col)}
+                  scope="col"
+                  aria-sort={col.sortable && sort === col.key ? (dir === 'asc' ? 'ascending' : 'descending') : 'none'}
+                >
+                  <span className="th-inner">
+                    {col.headerRender ? col.headerRender({ sort, dir }) : col.header}
+                    {col.sortable && sort === col.key && (
+                      <span className="sort-ind" aria-hidden="true">
+                        {dir === 'asc' ? <ChevronUpIcon size={12} aria-hidden="true"/> : <ChevronDownIcon size={12} aria-hidden="true"/>}
+                      </span>
+                    )}
+                  </span>
+                </th>
+              );
+            })}
           </tr>
         </thead>
         <tbody>
@@ -72,21 +79,27 @@ export default function DataTable({
               <td colSpan={columns.length} className="table-empty">{empty}</td>
             </tr>
           )}
-          {!loading && data.map((row) => (
-            <tr
-              key={resolveKey(row)}
-              className={onRowClick ? 'row-clickable' : undefined}
-              onClick={() => onRowClick && onRowClick(row)}
-              tabIndex={onRowClick ? 0 : undefined}
-              onKeyDown={e=>{ if(onRowClick && (e.key==='Enter' || e.key===' ')){ e.preventDefault(); onRowClick(row); }}}
-              role={onRowClick ? 'button' : undefined}
-              aria-label={onRowClick ? 'Fila interactiva' : undefined}
-            >
-              {columns.map((c) => (
-                <td key={c.key} className={c.className}>{c.render ? c.render(row) : row[c.key]}</td>
-              ))}
-            </tr>
-          ))}
+          {!loading && data.map((row) => {
+            const key = resolveKey(row);
+            const customClass = rowClassName ? rowClassName(row) : '';
+            const rowClasses = [onRowClick ? 'row-clickable' : '', customClass].filter(Boolean).join(' ') || undefined;
+            return (
+              <tr
+                key={key}
+                className={rowClasses}
+                data-selected={customClass && customClass.includes('is-selected') ? 'true' : undefined}
+                onClick={() => onRowClick && onRowClick(row)}
+                tabIndex={onRowClick ? 0 : undefined}
+                onKeyDown={e=>{ if(onRowClick && (e.key==='Enter' || e.key===' ')){ e.preventDefault(); onRowClick(row); }}}
+                role={onRowClick ? 'button' : undefined}
+                aria-label={onRowClick ? 'Fila interactiva' : undefined}
+              >
+                {columns.map((c) => (
+                  <td key={c.key} className={c.className}>{c.render ? c.render(row) : row[c.key]}</td>
+                ))}
+              </tr>
+            );
+          })}
         </tbody>
       </table>
     </div>
